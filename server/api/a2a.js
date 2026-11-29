@@ -1,4 +1,4 @@
-import { searchArchive } from "../lib/agent-data.js";
+import { searchArchive } from "../../lib/agent-data.js";
 
 const cardUrl = "https://nhanaz.io.vn/.well-known/agent-card.json";
 const rpc = (id, result) => ({ jsonrpc: "2.0", id, result });

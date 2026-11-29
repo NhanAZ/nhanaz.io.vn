@@ -1,4 +1,4 @@
-import { searchArchive } from "../lib/agent-data.js";
+import { searchArchive } from "../../lib/agent-data.js";
 
 const VERSION = "0.55";
 

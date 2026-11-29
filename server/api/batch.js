@@ -1,4 +1,4 @@
-import { publicUrl } from "../lib/agent-data.js";
+import { publicUrl } from "../../lib/agent-data.js";
 
 function bodyFrom(request) {
   if (request.body && typeof request.body === "object") return request.body;

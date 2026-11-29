@@ -1,4 +1,4 @@
-import { DOCUMENT_RESOURCES, publicUrl, searchArchive } from "../lib/agent-data.js";
+import { DOCUMENT_RESOURCES, publicUrl, searchArchive } from "../../lib/agent-data.js";
 
 const SERVER = { name: "nhanaz.io.vn read-only MCP", version: "1.0.0" };
 const UI_URI = "ui://nhanaz/archive.html";

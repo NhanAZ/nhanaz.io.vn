@@ -1,12 +1,22 @@
 # AGENTS.md
 
+Đọc skill `jean-web-stack` tại `C:\Users\NhanAZ\.codex\skills\jean-web-stack\SKILL.md` và skill `writing-clearly-and-concisely` tại `C:\Users\NhanAZ\.codex\skills\writing-clearly-and-concisely\SKILL.md` trước khi thực hiện thay đổi liên quan.
+
 Tài liệu này là ghi chú vận hành cho agent khi sửa project `nhanaz.io.vn`. Mục tiêu là giữ web giống một góc cá nhân của NhanAZ, không biến nó thành landing page bóng bẩy hoặc văn mẫu A.I.
+
+## Công nghệ giao diện
+
+- Next.js Pages Router tạo trang tĩnh từ nội dung HTML tiếng Việt và tiếng Anh hiện có. React đảm nhiệm giao diện dùng chung và tương tác mới.
+- Giao diện dùng Tailwind CSS v4 và component theo mẫu shadcn/ui. Giữ các token màu, Space Grotesk, bố cục vuông và đường kẻ của thiết kế hiện tại.
+- `assets/css/site.css` tiếp tục định kiểu nội dung bài và các trang chưa được chuyển sang utility classes. Không đổi nội dung bài chỉ để chuyển công nghệ.
+- Vercel giữ các API Node cần thiết. Không thêm backend, database hoặc dịch vụ runtime mới nếu một tính năng cụ thể không cần đến.
+- Các file HTML nguồn vẫn dùng để biên tập và kiểm tra SEO. `pages/[[...slug]].js` tạo trang React từ nội dung nguồn, còn `scripts/prepare-next-public.mjs` chuẩn bị tài nguyên tĩnh trong `public/`.
 
 ## Tinh thần chung
 
 - Đây là website cá nhân, blog, kho dự án và portfolio sống của Nguyễn Thành Nhân - NhanAZ.
-- Project đang chủ động dùng HTML, CSS và JavaScript thuần để dễ kiểm soát từng chi tiết.
-- Không thêm framework, bundler hoặc thư viện ngoài nếu việc đó chỉ để giải quyết một thay đổi nhỏ.
+- Nội dung được biên tập trong HTML hiện có, còn giao diện dùng chung được xây bằng React và Tailwind.
+- Giữ phần triển khai nhỏ, static-first và tương thích với Vercel. Không thêm runtime hoặc thư viện ngoài phạm vi công nghệ giao diện đã yêu cầu.
 - Giao diện ưu tiên cảm giác gọn, thẳng, có đường kẻ rõ, nhiều khoảng thở nhưng không để trống vô cớ.
 - Mọi thay đổi nên phục vụ việc đọc, tìm kiếm, lưu trữ và kể chuyện cá nhân.
 
@@ -47,7 +57,7 @@ Tài liệu này là ghi chú vận hành cho agent khi sửa project `nhanaz.io
 - Các bản tiếng Anh tương ứng nằm trong `en/posts/`, với slug tiếng Anh rõ nghĩa.
 - Các URL cũ `/projects/`, `/vibe/`, `/github/`, `/achievements/` và `/about/` chỉ phục vụ chuyển hướng `noindex`. Không đưa chúng vào sitemap hoặc menu. Trang GitHub cũ chuyển về trang chủ, không chuyển dữ liệu thành bài viết.
 - Blog ghim bài Giới thiệu và Dấu mốc ở đầu danh sách.
-- Header chỉ có logo, nút giao diện sáng/tối và liên kết đổi ngôn ngữ. Footer dùng chung một cấu trúc trên mọi trang tiếng Việt và một cấu trúc tương ứng trên mọi trang tiếng Anh.
+- Header chỉ có logo, nút giao diện sáng/tối và liên kết đổi ngôn ngữ. Footer dùng chung một cấu trúc trên mọi trang tiếng Việt và một cấu trúc tương ứng trên mọi trang tiếng Anh. Các component này nằm trong `components/site-shell.jsx`.
 - Bản tiếng Anh nằm trong thư mục `en/` và được biên tập thủ công song song với bản Việt. `scripts/build-english.mjs` chỉ kiểm tra cặp trang, canonical và hreflang, không dịch hoặc ghi đè file HTML.
 - Slug của bài tiếng Anh trong `en/posts/` phải được viết bằng tiếng Anh rõ nghĩa, không dùng lại slug tiếng Việt chỉ để hai thư mục trông giống nhau.
 - Khi đổi slug đã public, giữ URL cũ bằng một trang chuyển hướng `noindex`, đặt canonical về URL mới, bảo toàn query và hash bằng JavaScript, đồng thời bỏ URL cũ khỏi sitemap và cập nhật toàn bộ link nội bộ, hreflang, search index cùng nguồn máy đọc.
@@ -99,8 +109,8 @@ Tài liệu này là ghi chú vận hành cho agent khi sửa project `nhanaz.io
 
 ## CSS hiện có
 
-- CSS chính nằm ở `assets/css/site.css`.
-- Khi đổi CSS hoặc JS, nên tăng query version trong các file HTML để tránh cache cũ.
+- CSS nội dung chính nằm ở `assets/css/site.css`. Giao diện dùng chung dùng Tailwind trong `styles/tailwind.css`.
+- Khi đổi CSS hoặc JS nguồn, nên tăng query version trong các file HTML để tránh cache cũ.
 - Inline code và code block có màu riêng. Không đưa code block về trắng đen phẳng.
 - Code block dùng nền theme Dracula `#282a36`, chữ sáng, keyword hồng, function cyan, string xanh lá, comment xanh xám.
 - Biểu đồ kỹ thuật nên dùng SVG trong `assets/images/` khi cần tải xuống hoặc tái sử dụng.
@@ -111,8 +121,8 @@ Tài liệu này là ghi chú vận hành cho agent khi sửa project `nhanaz.io
 - Dark mode dùng các token màu ở đầu `assets/css/site.css`. Khi thêm block, bài viết hoặc tính năng mới, ưu tiên dùng `var(--ink)`, `var(--paper)`, `var(--soft)`, `var(--muted)`, `var(--line)` và các token semantic sẵn có thay vì viết màu sáng tối riêng trong từng selector.
 - Không tạo một bộ CSS dark mode riêng cho từng bài viết. Nội dung mới dùng đúng layout và token chung thì phải tự hoạt động ở cả hai giao diện.
 - Nếu thật sự cần màu mới, đặt một token có tên theo vai trò của màu trong `:root`, thêm giá trị tương ứng trong `html[data-theme="dark"]`, rồi dùng token đó ở component. Tránh đặt tên token theo màu cụ thể như `--white` hoặc `--black`.
-- `assets/js/theme.js` phải được nạp trong `<head>` trước `site.css` để áp dụng lựa chọn đã lưu mà không chớp nền sáng khi tải trang. Trang HTML mới cần giữ thứ tự này và dùng cùng query version hiện hành.
-- Nút chuyển giao diện dùng ô vuông đặc, đen ở light mode và trắng ở dark mode, được tạo tự động trong `.site-nav`. Không hardcode thêm nút ở từng trang.
+- Trong nguồn HTML, script khởi tạo theme phải nằm trước stylesheet để dùng lựa chọn đã lưu mà không chớp nền sáng. Khi Next.js dựng trang, `pages/[[...slug]].js` giữ script khởi tạo này, còn stylesheet và `assets/js/theme.js` được thay bằng CSS đã import trong `pages/_app.js` và component React.
+- Nút chuyển giao diện là component React, dùng ô vuông đặc, đen ở light mode và trắng ở dark mode. Không hardcode thêm nút vào từng trang.
 - Theme lần đầu đi theo `prefers-color-scheme`, sau đó tôn trọng lựa chọn đã lưu. Animation chuyển theme chỉ nội suy token màu, phải tiếp tục tôn trọng `prefers-reduced-motion` và không animate layout.
 - Với iframe hoặc widget ngoài như Giscus, đồng bộ theme bằng sự kiện `site:theme-change`. Hình ảnh và SVG có nền riêng có thể giữ nguyên nếu đó là một tài liệu hoặc biểu đồ độc lập, nhưng phải kiểm tra độ tương phản khi đặt trên nền tối.
 
@@ -132,7 +142,18 @@ Tài liệu này là ghi chú vận hành cho agent khi sửa project `nhanaz.io
 - Khi sửa HTML public, metadata, JSON-LD, `robots.txt` hoặc `sitemap.xml`, chạy `node scripts/check-seo.mjs`. Script kiểm tra URL sitemap, indexability, canonical, hreflang, robots, coverage trang public và sự khớp nhau giữa JSON-LD `dateModified` với sitemap `lastmod`.
 - Sau khi người dùng yêu cầu push một thay đổi liên quan SEO, AEO, GEO hoặc sitemap, chờ deployment rồi chạy `node scripts/check-seo.mjs --live`. Nếu có quyền truy cập Search Console, rà lại danh sách sitemap chỉ còn sitemap chuẩn trạng thái thành công, sau đó dùng URL Inspection cho từng URL đang nghi ngờ thay vì suy luận từ số tổng hợp.
 - Chạy `git diff --check` để bắt lỗi whitespace.
+- Chạy `npm run build` sau thay đổi router, React component, Tailwind/PostCSS, API route hoặc chuẩn bị public assets.
 - Khi sửa màu, component dùng nền, header, navigation, form, loader, code hoặc embed, kiểm tra cả light mode và dark mode ở desktop lẫn mobile. Bài viết văn bản thông thường không cần thêm CSS riêng cho dark mode.
-- Mở local bằng static server nếu thay đổi layout, filter, search, code block, TOC bài viết hoặc embed.
+- Chạy `npm run dev` nếu thay đổi layout, filter, search, code block, TOC bài viết hoặc embed.
 - Khi sửa TOC hoặc layout bài viết, test ít nhất một bài dài trong `posts/`: mục lục phải hiện, bấm mục lục phải đổi URL hash, heading phải hiện đầy đủ sau khi nhảy, bấm heading phải đổi URL hash, mở URL có hash phải cuộn tới đúng đề mục.
 - Không commit hoặc push nếu người dùng chưa yêu cầu trong lượt hiện tại.
+
+<!-- BEGIN:nextjs-agent-rules -->
+
+## This is NOT the Next.js you know
+
+This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+
+This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+
+<!-- END:nextjs-agent-rules -->
