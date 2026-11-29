@@ -34,8 +34,10 @@ jobs:
       - name: Install dependencies
         run: npm ci --ignore-scripts
       - name: Validate JavaScript
-        run: node --check assets/js/site.js && node --check assets/js/theme.js && node --check scripts/serve.mjs && node --check scripts/build-english.mjs && node --check scripts/check-seo.mjs
+        run: node --check assets/js/site.js && node --check assets/js/theme.js && node --check scripts/build-english.mjs && node --check scripts/check-seo.mjs && node --check scripts/prepare-next-public.mjs && node --check proxy.js
       - name: Validate Vietnamese-English pages
         run: node scripts/build-english.mjs
       - name: Validate SEO metadata
         run: node scripts/check-seo.mjs
+      - name: Build Next.js site
+        run: npm run build

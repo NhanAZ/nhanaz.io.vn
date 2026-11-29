@@ -682,6 +682,8 @@ const storeLanguageReadingPosition = (targetPath) => {
   }
 };
 
+window.storeLanguageReadingPosition = storeLanguageReadingPosition;
+
 const readLanguageReadingPosition = () => {
   try {
     const serialized = window.sessionStorage.getItem(LANGUAGE_READING_POSITION_KEY);

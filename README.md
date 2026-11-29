@@ -1,6 +1,6 @@
 # nhanaz.io.vn
 
-Personal blog, project archive, and living portfolio. Built with plain HTML, CSS, and a tiny bit of JavaScript, validated with GitHub Actions, and deployed through Vercel's Git integration.
+Personal blog, project archive, and living portfolio. Built with Next.js, React, Tailwind CSS, and shadcn/ui, validated with GitHub Actions, and deployed through Vercel's Git integration. Existing bilingual page content remains authored in HTML and is generated into Next.js pages at build time.
 
 ## Public machine-readable resources
 
@@ -15,13 +15,13 @@ The site has no account, authentication flow, or endpoint for changing content. 
 
 ## Preview locally
 
-From the repository root, run the static server:
+From the repository root, start the Next.js development server:
 
 ```powershell
-npm run serve
+npm run dev
 ```
 
-Then open `http://127.0.0.1:4174`.
+Then open `http://localhost:3000`.
 
 ## Add a bilingual post
 
@@ -36,25 +36,27 @@ Then open `http://127.0.0.1:4174`.
 - Homepage copy: `index.html`
 - Biography and contact: `about/index.html`
 - Project case studies: `projects/index.html`
-- Global styling: `assets/css/site.css`
+- Existing article and page styling: `assets/css/site.css`
+- Shared React components: `components/`
+- Tailwind design tokens and utilities: `styles/tailwind.css`
 - Space Grotesk files: `assets/fonts/`
 
 ## Deploy
 
-Push to `main` when authorized. `.github/workflows/static.yml` validates the public pages. Vercel's existing Git integration builds the public artifact with `scripts/build-vercel.mjs`.
+Push to `main` when authorized. `.github/workflows/static.yml` validates the source pages and runs the Next.js production build. Vercel's Git integration builds the Next.js project and deploys its serverless API routes.
 
 Before pushing, run:
 
 ```powershell
 node --check assets/js/site.js
 node --check assets/js/theme.js
-node --check scripts/serve.mjs
 node --check scripts/build-english.mjs
 node --check scripts/check-seo.mjs
-node --check scripts/build-vercel.mjs
+node --check scripts/prepare-next-public.mjs
+node --check proxy.js
 node scripts/build-english.mjs
 node scripts/check-seo.mjs
-node scripts/build-vercel.mjs
+npm run build
 git diff --check
 ```
 
