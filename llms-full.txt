@@ -224,3 +224,4 @@ Nguyễn Thành Nhân, còn dùng tên NhanAZ, đã tốt nghiệp ngành Công 
 - [Resource packs in Bedrock](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/resource-packs/) - Resource pack negotiation and what each observation establishes.
 - [Chunks and subchunks in Bedrock](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/chunks/) - Observed terrain sections, palettes and the limits of world reconstruction.
 - [NBT in Bedrock](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/nbt/) - NBT types and why network and disk representations differ.
+- [Bedrock session authentication](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/authentication/) - Account identity, connection authentication and display labels in tooling.

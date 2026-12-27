@@ -204,3 +204,4 @@ Other usernames associated with NhanAZ include NhânAZ, Ghast_Noob, GhastxNoob, 
 - [Resource Pack trong Bedrock](https://nhanaz.io.vn/wiki/minecraft/bedrock/resource-packs/) - Vòng đời thương lượng gói tài nguyên và ý nghĩa của từng loại bằng chứng.
 - [Chunk và subchunk trong Bedrock](https://nhanaz.io.vn/wiki/minecraft/bedrock/chunks/) - Cách đọc phần địa hình đã quan sát, palette và giới hạn của bản dựng thế giới.
 - [NBT trong Bedrock](https://nhanaz.io.vn/wiki/minecraft/bedrock/nbt/) - Kiểu dữ liệu NBT và lý do biểu diễn trên mạng khác dữ liệu lưu trên đĩa.
+- [Xác thực phiên Bedrock](https://nhanaz.io.vn/wiki/minecraft/bedrock/authentication/) - Phân biệt danh tính tài khoản, xác thực kết nối và nhãn hiển thị trong công cụ.
