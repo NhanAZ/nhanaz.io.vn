@@ -211,3 +211,4 @@ Other usernames associated with NhanAZ include NhânAZ, Ghast_Noob, GhastxNoob, 
 - [Golem Network](https://nhanaz.io.vn/wiki/minecraft/bedrock/golem-network/) - Chế độ kết nối Bedrock thực và phạm vi kiểm thử của nó.
 - [Golem MCP](https://nhanaz.io.vn/wiki/minecraft/bedrock/golem-mcp/) - Giao diện MCP cục bộ để điều khiển và truy vấn Golem.
 - [Kiểm thử tương thích Bedrock](https://nhanaz.io.vn/wiki/minecraft/bedrock/validation/) - Phân biệt kiểm thử tự động, phiên thực và bằng chứng hỗ trợ server.
+- [Vì sao mình làm Bedrock Engineering Suite](https://nhanaz.io.vn/posts/vi-sao-minh-lam-bedrock-engineering-suite/) - Nối việc ghi phiên, đọc packet và kiểm thử Bedrock thành một quy trình.
