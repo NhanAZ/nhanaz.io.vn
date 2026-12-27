@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import Head from "next/head";
 import { categories, topics, labelFor, prepareSearch, searchPrepared } from "../lib/taxonomy.js";
+import { FilterSelect } from "./filter-select.jsx";
 
 const kindLabels = {
   wiki: { vi: "Wiki", en: "Wiki" }, docs: { vi: "Docs", en: "Docs" },
@@ -169,23 +170,22 @@ export function CollectionExplorer({ entries, locale, kind = "", searchPage = fa
           <input type="search" value={filters.q} placeholder={en ? "Title, topic or keyword" : "Tiêu đề, chủ đề hoặc từ khóa"}
             onChange={(event) => update({ q: event.target.value })} />
         </label>
-        {searchPage && <label><span>{en ? "Content type" : "Loại nội dung"}</span>
-          <select value={filters.kind} onChange={(event) => update({ kind: event.target.value, category: "", topic: "" })}>
-            <option value="">{en ? "All types" : "Mọi loại"}</option>
-            {Object.keys(kindLabels).map((id) => <option key={id} value={id}>{kindLabel(id, locale)}</option>)}
-          </select></label>}
-        <label><span>{en ? "Topic" : "Chủ đề"}</span>
-          <select value={filters.topic} onChange={(event) => update({ topic: event.target.value })}>
-            <option value="">{en ? "All topics" : "Mọi chủ đề"}</option>
-            {topicIds.map((id) => <option key={id} value={id}>{labelFor(topics, id, locale)}</option>)}
-          </select></label>
-        <label><span>{en ? "Sort by" : "Sắp xếp"}</span>
-          <select value={filters.sort} onChange={(event) => update({ sort: event.target.value })}>
-            <option value={defaultSort}>{searchPage ? (en ? "Relevance" : "Phù hợp") : (en ? "Featured" : "Ưu tiên")}</option>
-            <option value="newest">{en ? "Newest" : "Mới nhất"}</option>
-            <option value="oldest">{en ? "Oldest" : "Cũ nhất"}</option>
-            <option value="title">{en ? "Title" : "Tên A đến Z"}</option>
-          </select></label>
+        {searchPage && <FilterSelect label={en ? "Content type" : "Loại nội dung"} value={filters.kind}
+          onChange={(kind) => update({ kind, category: "", topic: "" })}
+          options={[{ value: "", label: en ? "All types" : "Mọi loại" },
+            ...Object.keys(kindLabels).map((id) => ({ value: id, label: kindLabel(id, locale) }))]} />}
+        <FilterSelect label={en ? "Topic" : "Chủ đề"} value={filters.topic}
+          onChange={(topic) => update({ topic })}
+          options={[{ value: "", label: en ? "All topics" : "Mọi chủ đề" },
+            ...topicIds.map((id) => ({ value: id, label: labelFor(topics, id, locale) }))]} />
+        <FilterSelect label={en ? "Sort by" : "Sắp xếp"} value={filters.sort}
+          onChange={(sort) => update({ sort })}
+          options={[
+            { value: defaultSort, label: searchPage ? (en ? "Relevance" : "Phù hợp") : (en ? "Featured" : "Ưu tiên") },
+            { value: "newest", label: en ? "Newest" : "Mới nhất" },
+            { value: "oldest", label: en ? "Oldest" : "Cũ nhất" },
+            { value: "title", label: en ? "Title" : "Tên A đến Z" },
+          ]} />
       </div>
       <div className="category-filters" role="group" aria-label={en ? "Categories" : "Danh mục"}>
         <button type="button" aria-pressed={!filters.category} onClick={() => update({ category: "", topic: "" })}>

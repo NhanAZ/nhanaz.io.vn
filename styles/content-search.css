@@ -34,7 +34,7 @@
 
 .content-search input,
 .explorer-controls input,
-.explorer-controls select {
+.filter-select-trigger {
   width: 100%;
   min-width: 0;
   min-height: 42px;
@@ -47,7 +47,7 @@
 
 .content-search input:focus,
 .explorer-controls input:focus,
-.explorer-controls select:focus {
+.filter-select-trigger:focus-visible {
   outline: 1px solid var(--ink);
   outline-offset: 0;
 }
@@ -147,6 +147,126 @@
 .explorer-controls label {
   flex: 1 1 145px;
   min-width: 0;
+}
+
+.filter-select {
+  position: relative;
+  flex: 1 1 145px;
+  min-width: 0;
+  display: grid;
+  gap: 6px;
+}
+
+.filter-select:focus-within {
+  z-index: 2;
+}
+
+.filter-select-label {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.filter-select-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.filter-select-trigger:hover,
+.filter-select-trigger[aria-expanded="true"] {
+  border-color: var(--ink);
+}
+
+.filter-select-trigger svg {
+  flex: 0 0 auto;
+  color: var(--muted);
+}
+
+.filter-select-trigger[aria-expanded="true"] svg {
+  transform: rotate(180deg);
+}
+
+.filter-select-menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+  scrollbar-width: thin;
+  scrollbar-color: var(--muted) var(--soft);
+  padding: 4px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.filter-select-menu.is-above {
+  top: auto;
+  bottom: calc(100% + 6px);
+}
+
+.filter-select-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 38px;
+  padding: 7px 10px;
+  font-size: 15px;
+  line-height: 1.35;
+  cursor: pointer;
+}
+
+.filter-select-option[data-active="true"] {
+  background: var(--soft);
+}
+
+.filter-select-option[aria-selected="true"] {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+html {
+  scrollbar-color: var(--muted) var(--paper);
+}
+
+@supports selector(::-webkit-scrollbar) {
+  html,
+  .filter-select-menu {
+    scrollbar-color: auto;
+    scrollbar-width: auto;
+  }
+
+  html::-webkit-scrollbar,
+  .filter-select-menu::-webkit-scrollbar {
+    width: 10px;
+  }
+
+  html::-webkit-scrollbar-track {
+    background: var(--paper);
+  }
+
+  .filter-select-menu::-webkit-scrollbar-track {
+    background: var(--soft);
+  }
+
+  html::-webkit-scrollbar-thumb {
+    background: var(--muted);
+    border: 2px solid var(--paper);
+    border-radius: 0;
+  }
+
+  .filter-select-menu::-webkit-scrollbar-thumb {
+    background: var(--muted);
+    border: 2px solid var(--soft);
+    border-radius: 0;
+  }
 }
 
 .explorer-controls .explorer-query {
@@ -262,7 +382,8 @@
     padding: 32px 0 60px;
   }
 
-  .explorer-controls label {
+  .explorer-controls label,
+  .filter-select {
     flex-basis: 140px;
   }
 
