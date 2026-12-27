@@ -121,9 +121,7 @@ function ThemeSwitch({ isEnglish }) {
       onClick={toggleTheme}
     >
       <span
-        className={isDark
-          ? "block size-[18px] bg-paper transition-colors duration-[260ms]"
-          : "block size-[18px] bg-ink transition-colors duration-[260ms]"}
+        className="block size-[18px] bg-[var(--theme-switch-fill)] transition-colors duration-[260ms]"
         aria-hidden="true"
       />
     </Button>
