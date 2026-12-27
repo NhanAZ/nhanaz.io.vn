@@ -221,3 +221,4 @@ Nguyễn Thành Nhân, còn dùng tên NhanAZ, đã tốt nghiệp ngành Công 
 - [Minecraft Bedrock protocol](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/protocol/) - Communication layers and how to interpret Bedrock protocol versions.
 - [Bedrock packet structure](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/packet/) - How packets, fields and evidence of byte boundaries differ.
 - [RakNet in Bedrock](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/raknet/) - The transport layer's role and the limits of observing Bedrock packets.
+- [Resource packs in Bedrock](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/resource-packs/) - Resource pack negotiation and what each observation establishes.
