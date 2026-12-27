@@ -202,3 +202,4 @@ Other usernames associated with NhanAZ include NhânAZ, Ghast_Noob, GhastxNoob, 
 - [Cấu trúc packet Bedrock](https://nhanaz.io.vn/wiki/minecraft/bedrock/packet/) - Phân biệt packet, trường dữ liệu và bằng chứng về vị trí byte trên đường truyền.
 - [RakNet trong Bedrock](https://nhanaz.io.vn/wiki/minecraft/bedrock/raknet/) - Vai trò của lớp vận chuyển và giới hạn khi quan sát packet Bedrock.
 - [Resource Pack trong Bedrock](https://nhanaz.io.vn/wiki/minecraft/bedrock/resource-packs/) - Vòng đời thương lượng gói tài nguyên và ý nghĩa của từng loại bằng chứng.
+- [Chunk và subchunk trong Bedrock](https://nhanaz.io.vn/wiki/minecraft/bedrock/chunks/) - Cách đọc phần địa hình đã quan sát, palette và giới hạn của bản dựng thế giới.

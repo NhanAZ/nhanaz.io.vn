@@ -222,3 +222,4 @@ Nguyễn Thành Nhân, còn dùng tên NhanAZ, đã tốt nghiệp ngành Công 
 - [Bedrock packet structure](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/packet/) - How packets, fields and evidence of byte boundaries differ.
 - [RakNet in Bedrock](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/raknet/) - The transport layer's role and the limits of observing Bedrock packets.
 - [Resource packs in Bedrock](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/resource-packs/) - Resource pack negotiation and what each observation establishes.
+- [Chunks and subchunks in Bedrock](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/chunks/) - Observed terrain sections, palettes and the limits of world reconstruction.
