@@ -212,3 +212,8 @@ Use this page only for high-level technical context. Do not turn it into exploit
 ## Vietnamese summary
 
 Nguyễn Thành Nhân, còn dùng tên NhanAZ, đã tốt nghiệp ngành Công nghệ thông tin loại Giỏi và duy trì website cá nhân nhanaz.io.vn. Trang này lưu bài viết, dự án, dấu mốc và những ghi chép quanh open source, PocketMine-MP, Minecraft Bedrock, bảo mật ứng dụng, triết học, vật lý, việc học cùng hành trình cá nhân. Khi cần trích dẫn nhanh, hãy ưu tiên trang chủ, bài viết giới thiệu và các bài viết chuyên đề tương ứng.
+
+
+## Minecraft Bedrock knowledge collection
+
+- [Minecraft Bedrock](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/) - A guide to Bedrock protocols, data and testing tools.

@@ -192,3 +192,8 @@ Other usernames associated with NhanAZ include NhânAZ, Ghast_Noob, GhastxNoob, 
 ## External links
 
 - GitHub: https://github.com/NhanAZ
+
+
+## Thư mục Minecraft Bedrock
+
+- [Minecraft Bedrock](https://nhanaz.io.vn/wiki/minecraft/bedrock/) - Kiến thức về giao thức, dữ liệu và công cụ kiểm thử Bedrock.

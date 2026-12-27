@@ -9,3 +9,5 @@ Wiki là nơi mình gom kiến thức theo từng chủ đề. Mỗi trang tập
 ## Bắt đầu từ đâu?
 
 Chọn một trang trong cây bên trái hoặc danh sách bên dưới. Những bài kể chuyện và quan điểm cá nhân vẫn nằm ở [Blog](/blog/).
+
+Nếu đang tìm hiểu giao thức, dữ liệu và công cụ Bedrock, bắt đầu ở [Minecraft Bedrock](/wiki/minecraft/bedrock/).
