@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { StaticPage } from "../../components/static-page.jsx";
+import { addMarkdownBlogEntries, markdownPaths, markdownPageFor } from "../../lib/markdown-content.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const sourceRoot = path.join(root, "en");
@@ -60,11 +61,19 @@ export async function getStaticPaths() {
       return { params: { slug: segments } };
     });
 
+  const known = new Set(paths.map(({ params }) => "/en/" + params.slug.join("/") + "/"));
+  for (const url of markdownPaths("en")) {
+    if (!known.has(url)) paths.push({ params: { slug: url.split("/").filter(Boolean).slice(1) } });
+  }
   return { paths, fallback: false };
 }
 
 export async function getStaticProps(context) {
   const segments = context.params.slug || [];
+  const markdownPage = markdownPageFor("/en/" + segments.join("/") + "/", "en");
+  if (markdownPage) {
+    return { props: { markdownPage, locale: "en", hasSiteShell: true, alternatePath: markdownPage.alternatePath } };
+  }
   const sourceDirectory = path.resolve(sourceRoot, ...segments);
   const relativePath = path.relative(sourceRoot, sourceDirectory);
   if (relativePath.startsWith("..") || path.isAbsolute(relativePath)) {
@@ -73,5 +82,7 @@ export async function getStaticProps(context) {
 
   const sourcePath = path.join(sourceDirectory, "index.html");
   if (!fs.existsSync(sourcePath)) return { notFound: true };
-  return { props: extractPage(fs.readFileSync(sourcePath, "utf8")) };
+  const page = extractPage(fs.readFileSync(sourcePath, "utf8"));
+  if (segments.join("/") === "blog") page.contentHtml = addMarkdownBlogEntries(page.contentHtml, "en");
+  return { props: page };
 }

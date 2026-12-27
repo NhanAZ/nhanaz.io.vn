@@ -228,4 +228,52 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/privacy/" />
     <lastmod>2026-11-13</lastmod>
   </url>
+<url>
+    <loc>https://nhanaz.io.vn/wiki/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/" />
+    <lastmod>2026-12-27</lastmod>
+  </url>
+<url>
+    <loc>https://nhanaz.io.vn/en/wiki/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/" />
+    <lastmod>2026-12-27</lastmod>
+  </url>
+<url>
+    <loc>https://nhanaz.io.vn/wiki/minecraft/pocketmine-mp/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/minecraft/pocketmine-mp/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/minecraft/pocketmine-mp/" />
+    <lastmod>2026-12-27</lastmod>
+  </url>
+<url>
+    <loc>https://nhanaz.io.vn/en/wiki/minecraft/pocketmine-mp/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/minecraft/pocketmine-mp/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/minecraft/pocketmine-mp/" />
+    <lastmod>2026-12-27</lastmod>
+  </url>
+<url>
+    <loc>https://nhanaz.io.vn/docs/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/docs/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/docs/" />
+    <lastmod>2026-12-27</lastmod>
+  </url>
+<url>
+    <loc>https://nhanaz.io.vn/en/docs/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/docs/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/docs/" />
+    <lastmod>2026-12-27</lastmod>
+  </url>
+<url>
+    <loc>https://nhanaz.io.vn/docs/writing/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/docs/writing/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/docs/writing/" />
+    <lastmod>2026-12-27</lastmod>
+  </url>
+<url>
+    <loc>https://nhanaz.io.vn/en/docs/writing/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/docs/writing/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/docs/writing/" />
+    <lastmod>2026-12-27</lastmod>
+  </url>
 </urlset>

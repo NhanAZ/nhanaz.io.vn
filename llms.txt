@@ -10,6 +10,9 @@ Agent instructions đầy đủ nằm ở [agent-instructions.md](https://nhanaz
 
 ## Điều hướng nhanh
 
+- [Wiki](https://nhanaz.io.vn/wiki/) - Ghi chép kiến thức theo chủ đề
+- [Docs](https://nhanaz.io.vn/docs/) - Hướng dẫn sử dụng và biên tập
+- [Cách viết bài bằng Markdown](https://nhanaz.io.vn/docs/writing/)
 - [Trang chủ HTML](https://nhanaz.io.vn/)
 - [Trang chủ Markdown](https://nhanaz.io.vn/index.md)
 - [Giới thiệu về Nguyễn Thành Nhân](https://nhanaz.io.vn/posts/gioi-thieu/)

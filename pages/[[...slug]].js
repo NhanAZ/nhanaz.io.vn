@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { StaticPage } from "../components/static-page.jsx";
+import { addMarkdownBlogEntries, markdownPaths, markdownPageFor } from "../lib/markdown-content.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const skippedDirectories = new Set([".git", ".next", "en", "node_modules", "outputs", "public", "_site", ".vercel"]);
@@ -63,12 +64,20 @@ export async function getStaticPaths() {
       return { params: { slug: segments } };
     });
 
+  const known = new Set(paths.map(({ params }) => "/" + params.slug.join("/") + "/"));
+  for (const url of markdownPaths("vi")) {
+    if (!known.has(url)) paths.push({ params: { slug: url.split("/").filter(Boolean) } });
+  }
   return { paths, fallback: false };
 }
 
 export async function getStaticProps(context) {
   const locale = "vi";
   const segments = context.params.slug || [];
+  const markdownPage = markdownPageFor("/" + segments.join("/") + "/", locale);
+  if (markdownPage) {
+    return { props: { markdownPage, locale, hasSiteShell: true, alternatePath: markdownPage.alternatePath } };
+  }
   const sourceDirectory = path.resolve(root, ...segments);
   const rootPath = root;
   const relativePath = path.relative(rootPath, sourceDirectory);
@@ -81,5 +90,6 @@ export async function getStaticProps(context) {
   if (!fs.existsSync(sourcePath)) return { notFound: true };
 
   const page = extractPage(fs.readFileSync(sourcePath, "utf8"), locale);
+  if (segments.join("/") === "blog") page.contentHtml = addMarkdownBlogEntries(page.contentHtml, locale);
   return { props: page };
 }

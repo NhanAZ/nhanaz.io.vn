@@ -511,7 +511,14 @@ const initAgentModeView = () => {
   document.documentElement.dataset.agentView = "true";
   return true;
 };
-const SITE_SEARCH_INDEX = isEnglish ? SITE_SEARCH_INDEX_EN : SITE_SEARCH_INDEX_VI;
+const legacySearchIndex = isEnglish ? SITE_SEARCH_INDEX_EN : SITE_SEARCH_INDEX_VI;
+const markdownSearchIndex = (window.NHANAZ_MARKDOWN_INDEX || [])
+  .filter((entry) => entry.locale === (isEnglish ? "en" : "vi"));
+const markdownUrls = new Set(markdownSearchIndex.map((entry) => entry.url));
+const SITE_SEARCH_INDEX = [
+  ...markdownSearchIndex,
+  ...legacySearchIndex.filter((entry) => !markdownUrls.has(entry.url)),
+];
 const ARTICLE_COMMENTS_CONFIG = {
   repo: "NhanAZ/nhanaz.io.vn",
   repoId: "R_kgDOMOlsIA",
@@ -1600,7 +1607,7 @@ const initEntryPriorities = () => {
 const initArticleComments = () => {
   const articleLayout = document.querySelector("main > article > .article-layout");
 
-  if (!articleLayout || articleLayout.parentElement?.querySelector(":scope > .article-comments")) {
+  if (!articleLayout || articleLayout.closest(".knowledge-layout") || articleLayout.parentElement?.querySelector(":scope > .article-comments")) {
     return;
   }
 

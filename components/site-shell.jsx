@@ -215,6 +215,17 @@ function SiteSearch({ isEnglish }) {
   );
 }
 
+function CollectionNav({ isEnglish }) {
+  const prefix = isEnglish ? "/en" : "";
+  return (
+    <nav className="collection-nav shell" aria-label={isEnglish ? "Content collections" : "Kho nội dung"}>
+      <a href={prefix + "/wiki/"}>Wiki</a>
+      <a href={prefix + "/docs/"}>Docs</a>
+      <a href={prefix + "/blog/"}>Blog</a>
+    </nav>
+  );
+}
+
 function SiteFooter({ isEnglish }) {
   return (
     <footer className="site-footer shell mt-0 bg-inverse-bg text-inverse-text">
@@ -251,6 +262,7 @@ export function SiteShell({ isEnglish, alternatePath, children }) {
   return (
     <>
       <SiteHeader isEnglish={isEnglish} alternatePath={alternatePath} />
+      <CollectionNav isEnglish={isEnglish} />
       <SiteSearch isEnglish={isEnglish} />
       {children}
       <SiteFooter isEnglish={isEnglish} />

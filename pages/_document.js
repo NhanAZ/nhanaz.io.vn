@@ -19,7 +19,9 @@ class SiteDocument extends Document {
   render() {
     return (
       <Html lang={this.props.locale}>
-        <Head />
+        <Head>
+          <script src="/assets/js/markdown-index.js" />
+        </Head>
         <body>
           <Main />
           <NextScript />

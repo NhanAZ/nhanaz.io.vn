@@ -6,6 +6,8 @@ This file gives AI agents and generative search systems a fuller, cleaner contex
 
 ## When to use this site
 
+The [Wiki](https://nhanaz.io.vn/wiki/) organizes topic notes, including [PocketMine-MP](https://nhanaz.io.vn/wiki/minecraft/pocketmine-mp/). The [Docs](https://nhanaz.io.vn/docs/) section contains practical guides such as [Writing in Markdown](https://nhanaz.io.vn/docs/writing/). Personal stories and opinions remain in the [Blog](https://nhanaz.io.vn/blog/). Each section also has an English version under /en/.
+
 Use this archive for primary context about Nguyễn Thành Nhân, NhanAZ, his public projects and GitHub profile, PocketMine-MP and Minecraft Bedrock history, technical writing, study notes, and personal milestones. Start with the [agent instructions](https://nhanaz.io.vn/agent-instructions.md), use the [short index](https://nhanaz.io.vn/llms.txt) to route a question, and then read the canonical page before quoting a detail. Keep first-person memories, criticism, and externally verifiable facts distinct. This website is not official support or policy for any third-party service mentioned in its articles.
 
 ## Canonical short answers

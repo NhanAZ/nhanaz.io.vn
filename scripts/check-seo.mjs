@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { readMarkdownPages, markdownPageFor } from "../lib/markdown-content.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const baseUrl = "https://nhanaz.io.vn";
@@ -345,6 +346,19 @@ const validateAssetVersions = () => {
 };
 
 const readLocalPage = (relativePath) => {
+  const url = "/" + relativePath.replace(/index\.html$/, "");
+  const source = readMarkdownPages().find((page) => page.url === url);
+  if (source && !fs.existsSync(path.join(root, relativePath))) {
+    const page = markdownPageFor(url, source.locale);
+    const vi = source.locale === "vi" ? url : page.alternatePath;
+    const en = source.locale === "en" ? url : page.alternatePath;
+    return `<meta name="robots" content="index, follow">
+      <link rel="canonical" href="${baseUrl}${url}">
+      <link rel="alternate" hreflang="vi" href="${baseUrl}${vi}">
+      <link rel="alternate" hreflang="en" href="${baseUrl}${en}">
+      <link rel="alternate" hreflang="x-default" href="${baseUrl}${vi}">
+      <li>${page.minutes} ${source.locale === "en" ? "min read" : "phút đọc"}</li>`;
+  }
   const filePath = path.join(root, relativePath);
   if (!fs.existsSync(filePath)) {
     fail(`Missing sitemap page: ${relativePath}`);
@@ -440,6 +454,15 @@ validateAssetVersions();
 await validateBlogReadingTimes((relativePath) => readLocalPage(relativePath), "local");
 await validateSitemapEntries(entries, (relativePath) => readLocalPage(relativePath), "local");
 validateLocalCoverage(entries);
+for (const page of readMarkdownPages()) {
+  if (!entries.some((entry) => entry.url === baseUrl + page.url)) {
+    fail(`Markdown page missing from sitemap.xml: ${page.url}`);
+  }
+  if (!readMarkdownPages().some((other) => other.kind === page.kind
+    && other.translationKey === page.translationKey && other.locale !== page.locale)) {
+    fail(`Markdown page missing translation: ${page.url}`);
+  }
+}
 
 if (liveMode) {
   await validateLiveSite(entries);

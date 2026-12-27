@@ -1,6 +1,6 @@
 # nhanaz.io.vn
 
-Personal blog, project archive, and living portfolio. Built with Next.js, React, Tailwind CSS, and shadcn/ui, validated with GitHub Actions, and deployed through Vercel's Git integration. Existing bilingual page content remains authored in HTML and is generated into Next.js pages at build time.
+Personal wiki, docs, blog, and portfolio. Built with Next.js, React, Tailwind CSS, and shadcn/ui, validated with GitHub Actions, and deployed through Vercel's Git integration. New collection pages are authored in Markdown and generated at build time. Existing HTML pages remain available.
 
 ## Public machine-readable resources
 
@@ -23,7 +23,25 @@ npm run dev
 
 Then open `http://localhost:3000`.
 
-## Add a bilingual post
+## Add a Markdown page
+
+Place a file in `content/wiki/vi/`, `content/docs/vi/`, or `content/blog/vi/`. Use nested folders for the navigation tree and `index.md` for a folder landing page. Add the English file under the corresponding `en` directory with the same `translationKey`.
+
+```yaml
+---
+title: Tên trang
+description: Một câu mô tả trang.
+translationKey: ten-trang
+category: Chủ đề
+order: 20
+---
+```
+
+The optional `path` field preserves an existing URL when migrating a page. The optional `date` field records a blog publication date. Markdown supports tables, fenced code, and ordinary HTML from trusted repository authors.
+
+Run the development server to preview changes. Restart it after adding a page to refresh the generated search index. Add new public URLs and their language alternates to `sitemap.xml`, and update `llms.txt` and `llms-full.txt` when the collection changes. Run the SEO check and production build before deployment.
+
+## Add a legacy HTML post
 
 1. Create the Vietnamese page in `posts/<slug>/index.html` and its manually edited English pair in `en/posts/<english-slug>/index.html`.
 2. Update the title, description, canonical URL, dates, category, article body, and reciprocal `hreflang` links on both pages.
