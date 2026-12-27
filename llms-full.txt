@@ -219,3 +219,4 @@ Nguyễn Thành Nhân, còn dùng tên NhanAZ, đã tốt nghiệp ngành Công 
 - [Minecraft Bedrock](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/) - A guide to Bedrock protocols, data and testing tools.
 - [Bedrock Engineering Suite](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/engineering-suite/) - An overview of the toolkit for recording and examining Bedrock sessions.
 - [Minecraft Bedrock protocol](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/protocol/) - Communication layers and how to interpret Bedrock protocol versions.
+- [Bedrock packet structure](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/packet/) - How packets, fields and evidence of byte boundaries differ.
