@@ -230,3 +230,4 @@ Nguyễn Thành Nhân, còn dùng tên NhanAZ, đã tốt nghiệp ngành Công 
 - [Golem](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/golem/) - Testing behavior on a controlled server with Golem.
 - [Golem Network](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/golem-network/) - Real Bedrock connections and the scope of network testing.
 - [Golem MCP](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/golem-mcp/) - The local MCP interface for controlling and querying Golem.
+- [Bedrock compatibility validation](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/validation/) - Automated tests, live sessions and evidence of server support.
