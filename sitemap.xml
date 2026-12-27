@@ -516,4 +516,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/posts/when-a-bedrock-update-changes-the-protocol/" />
     <lastmod>2026-12-27</lastmod>
   </url>
+  <url>
+    <loc>https://nhanaz.io.vn/posts/golem-va-bai-toan-kiem-thu-minecraft/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/posts/golem-va-bai-toan-kiem-thu-minecraft/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/posts/golem-and-minecraft-testing/" />
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://nhanaz.io.vn/en/posts/golem-and-minecraft-testing/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/posts/golem-va-bai-toan-kiem-thu-minecraft/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/posts/golem-and-minecraft-testing/" />
+    <lastmod>2026-12-27</lastmod>
+  </url>
 </urlset>
