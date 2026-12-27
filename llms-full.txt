@@ -228,3 +228,4 @@ Nguyễn Thành Nhân, còn dùng tên NhanAZ, đã tốt nghiệp ngành Công 
 - [Bedrock session captures](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/capture/) - The BES capture format, integrity and the limits of a recorded session.
 - [Capture analysis and export](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/analysis/) - Choosing outputs for inspection, verification and storage after a Bedrock session.
 - [Golem](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/golem/) - Testing behavior on a controlled server with Golem.
+- [Golem Network](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/golem-network/) - Real Bedrock connections and the scope of network testing.
