@@ -235,3 +235,4 @@ Nguyễn Thành Nhân, còn dùng tên NhanAZ, đã tốt nghiệp ngành Công 
 - [The layers of a Minecraft Bedrock packet](https://nhanaz.io.vn/en/posts/the-layers-of-a-bedrock-packet/) - From network datagrams to fields, each observation point answers a different question.
 - [From session data to a Minecraft world](https://nhanaz.io.vn/en/posts/from-session-data-to-a-minecraft-world/) - What observed world sections can reconstruct, and which gaps remain.
 - [Why can two Bedrock servers on the same version behave differently?](https://nhanaz.io.vn/en/posts/why-bedrock-servers-on-the-same-version-differ/) - A version number starts a compatibility matrix but does not replace testing.
+- [When a Bedrock update changes the protocol](https://nhanaz.io.vn/en/posts/when-a-bedrock-update-changes-the-protocol/) - The 1.26.70 review illustrates why schemas, codecs and tests need to be tracked together.
