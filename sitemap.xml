@@ -324,4 +324,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/minecraft/bedrock/packet/" />
     <lastmod>2026-12-27</lastmod>
   </url>
+  <url>
+    <loc>https://nhanaz.io.vn/wiki/minecraft/bedrock/raknet/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/minecraft/bedrock/raknet/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/minecraft/bedrock/raknet/" />
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://nhanaz.io.vn/en/wiki/minecraft/bedrock/raknet/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/minecraft/bedrock/raknet/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/minecraft/bedrock/raknet/" />
+    <lastmod>2026-12-27</lastmod>
+  </url>
 </urlset>
