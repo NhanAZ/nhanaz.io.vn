@@ -480,4 +480,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/posts/the-layers-of-a-bedrock-packet/" />
     <lastmod>2026-12-27</lastmod>
   </url>
+  <url>
+    <loc>https://nhanaz.io.vn/posts/tu-du-lieu-phien-den-mot-the-gioi-minecraft/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/posts/tu-du-lieu-phien-den-mot-the-gioi-minecraft/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/posts/from-session-data-to-a-minecraft-world/" />
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://nhanaz.io.vn/en/posts/from-session-data-to-a-minecraft-world/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/posts/tu-du-lieu-phien-den-mot-the-gioi-minecraft/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/posts/from-session-data-to-a-minecraft-world/" />
+    <lastmod>2026-12-27</lastmod>
+  </url>
 </urlset>

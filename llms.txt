@@ -213,3 +213,4 @@ Other usernames associated with NhanAZ include NhânAZ, Ghast_Noob, GhastxNoob, 
 - [Kiểm thử tương thích Bedrock](https://nhanaz.io.vn/wiki/minecraft/bedrock/validation/) - Phân biệt kiểm thử tự động, phiên thực và bằng chứng hỗ trợ server.
 - [Vì sao mình làm Bedrock Engineering Suite](https://nhanaz.io.vn/posts/vi-sao-minh-lam-bedrock-engineering-suite/) - Nối việc ghi phiên, đọc packet và kiểm thử Bedrock thành một quy trình.
 - [Một packet đi qua những lớp nào trong Minecraft Bedrock?](https://nhanaz.io.vn/posts/mot-packet-bedrock-di-qua-nhung-lop-nao/) - Từ datagram mạng đến trường dữ liệu, mỗi điểm quan sát trả lời một câu hỏi khác nhau.
+- [Từ dữ liệu phiên kết nối đến một thế giới Minecraft](https://nhanaz.io.vn/posts/tu-du-lieu-phien-den-mot-the-gioi-minecraft/) - Những gì có thể dựng lại từ các phần thế giới đã quan sát và những khoảng trống còn lại.
