@@ -492,4 +492,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/posts/from-session-data-to-a-minecraft-world/" />
     <lastmod>2026-12-27</lastmod>
   </url>
+  <url>
+    <loc>https://nhanaz.io.vn/posts/vi-sao-server-cung-phien-ban-bedrock-van-khac-nhau/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/posts/vi-sao-server-cung-phien-ban-bedrock-van-khac-nhau/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/posts/why-bedrock-servers-on-the-same-version-differ/" />
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://nhanaz.io.vn/en/posts/why-bedrock-servers-on-the-same-version-differ/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/posts/vi-sao-server-cung-phien-ban-bedrock-van-khac-nhau/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/posts/why-bedrock-servers-on-the-same-version-differ/" />
+    <lastmod>2026-12-27</lastmod>
+  </url>
 </urlset>

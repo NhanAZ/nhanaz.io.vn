@@ -214,3 +214,4 @@ Other usernames associated with NhanAZ include NhânAZ, Ghast_Noob, GhastxNoob, 
 - [Vì sao mình làm Bedrock Engineering Suite](https://nhanaz.io.vn/posts/vi-sao-minh-lam-bedrock-engineering-suite/) - Nối việc ghi phiên, đọc packet và kiểm thử Bedrock thành một quy trình.
 - [Một packet đi qua những lớp nào trong Minecraft Bedrock?](https://nhanaz.io.vn/posts/mot-packet-bedrock-di-qua-nhung-lop-nao/) - Từ datagram mạng đến trường dữ liệu, mỗi điểm quan sát trả lời một câu hỏi khác nhau.
 - [Từ dữ liệu phiên kết nối đến một thế giới Minecraft](https://nhanaz.io.vn/posts/tu-du-lieu-phien-den-mot-the-gioi-minecraft/) - Những gì có thể dựng lại từ các phần thế giới đã quan sát và những khoảng trống còn lại.
+- [Vì sao hai server cùng phiên bản Bedrock vẫn có thể hoạt động khác nhau?](https://nhanaz.io.vn/posts/vi-sao-server-cung-phien-ban-bedrock-van-khac-nhau/) - Số phiên bản là điểm bắt đầu cho ma trận tương thích, chưa phải kết quả kiểm thử.
