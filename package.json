@@ -6,6 +6,7 @@
     "dev": "next dev",
     "predev": "node scripts/prepare-next-public.mjs",
     "build": "next build",
+    "test:search": "node --test scripts/test-search.mjs",
     "prebuild": "node scripts/prepare-next-public.mjs",
     "start": "next start"
   },

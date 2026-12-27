@@ -32,12 +32,15 @@ Place a file in `content/wiki/vi/`, `content/docs/vi/`, or `content/blog/vi/`. U
 title: Tên trang
 description: Một câu mô tả trang.
 translationKey: ten-trang
-category: Chủ đề
+category: technology
+topics: [web]
 order: 20
 ---
 ```
 
 The optional `path` field preserves an existing URL when migrating a page. The optional `date` field records a blog publication date. Markdown supports tables, fenced code, and ordinary HTML from trusted repository authors.
+
+Use category and topic IDs from `lib/taxonomy.js` in both languages. The search index is generated from Markdown and the legacy blog archive. Add legacy HTML post classifications to `blogTaxonomy` in `lib/content-catalog.js`. Search supports Vietnamese without accents, topic aliases, minor typos, and article text.
 
 Run the development server to preview changes. Restart it after adding a page to refresh the generated search index. Add new public URLs and their language alternates to `sitemap.xml`, and update `llms.txt` and `llms-full.txt` when the collection changes. Run the SEO check and production build before deployment.
 
@@ -45,7 +48,7 @@ Run the development server to preview changes. Restart it after adding a page to
 
 1. Create the Vietnamese page in `posts/<slug>/index.html` and its manually edited English pair in `en/posts/<english-slug>/index.html`.
 2. Update the title, description, canonical URL, dates, category, article body, and reciprocal `hreflang` links on both pages.
-3. Add the post to the relevant home and blog indexes, then update both search indexes in `assets/js/site.js`.
+3. Add the post to the relevant home and blog indexes, then add its classification to `blogTaxonomy` in `lib/content-catalog.js`.
 4. Update `sitemap.xml`, `llms.txt`, `llms-full.txt`, and `entity.json` when the new content changes those sources.
 5. Run the validation commands below before deployment.
 

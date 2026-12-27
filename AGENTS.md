@@ -61,7 +61,7 @@ Tài liệu này là ghi chú vận hành cho agent khi sửa project `nhanaz.io
 - Bản tiếng Anh nằm trong thư mục `en/` và được biên tập thủ công song song với bản Việt. `scripts/build-english.mjs` chỉ kiểm tra cặp trang, canonical và hreflang, không dịch hoặc ghi đè file HTML.
 - Slug của bài tiếng Anh trong `en/posts/` phải được viết bằng tiếng Anh rõ nghĩa, không dùng lại slug tiếng Việt chỉ để hai thư mục trông giống nhau.
 - Khi đổi slug đã public, giữ URL cũ bằng một trang chuyển hướng `noindex`, đặt canonical về URL mới, bảo toàn query và hash bằng JavaScript, đồng thời bỏ URL cũ khỏi sitemap và cập nhật toàn bộ link nội bộ, hreflang, search index cùng nguồn máy đọc.
-- Khi thêm trang mới, cập nhật sitemap, `llms.txt`, search index trong `assets/js/site.js`, các link liên quan trên index nếu cần.
+- Khi thêm trang mới, cập nhật sitemap, `llms.txt`, danh mục trong frontmatter hoặc `lib/content-catalog.js`, các link liên quan trên index nếu cần.
 - Nguồn máy đọc gồm `llms.txt`, `llms-full.txt` và `entity.json`. Khi đổi danh tính, trang chính, AEO hoặc GEO thì kiểm tra ba file này cùng nhau.
 - Khi thêm hoặc thay đổi bộ đếm, analytics, Speed Insights, API có lưu dữ liệu, storage, nền tảng hosting hoặc dịch vụ bên ngoài, cập nhật đồng thời `privacy/index.html` và `en/privacy/index.html` trong cùng thay đổi. Chính sách phải nói rõ loại dữ liệu, mục đích, nơi lưu hoặc bên xử lý và thời gian lưu nếu biết. Cập nhật metadata, `dateModified` và `sitemap.xml` khi nội dung chính sách thay đổi.
 
@@ -100,9 +100,9 @@ Tài liệu này là ghi chú vận hành cho agent khi sửa project `nhanaz.io
 
 ## JavaScript hiện có
 
-- `assets/js/site.js` chứa tìm kiếm toàn site, đổi ngôn ngữ, filter thành tích, loader Canva và các enhancer nhẹ.
+- `assets/js/site.js` chứa đổi ngôn ngữ, filter thành tích, loader Canva và các enhancer nhẹ.
 - Nút đổi ngôn ngữ lưu và khôi phục vị trí đọc giữa hai trang Việt - Anh bằng block nội dung, đề mục tương ứng và tiến độ toàn bài làm fallback. Khi sửa `.language-switch`, `.prose` hoặc thứ tự heading của một cặp bài, phải kiểm tra chuyển đổi ở giữa bài theo cả hai chiều, không để người đọc bị trả về đầu trang.
-- Tìm kiếm toàn site lấy dữ liệu từ `SITE_SEARCH_INDEX_VI` và `SITE_SEARCH_INDEX_EN`.
+- Tìm kiếm và bộ lọc dùng `components/content-search.jsx`, mã danh mục trong `lib/taxonomy.js` và dữ liệu từ `lib/content-catalog.js`. Script chuẩn bị public tạo `search-index.json` khi chạy dev hoặc build. Chạy `npm run test:search` khi sửa tìm kiếm hoặc danh mục.
 - Filter thành tích dựa vào dữ liệu trong DOM của `.record-item`. Khi sửa markup phần này phải kiểm tra lại việc ẩn hiện thật sự.
 - Code block trong bài viết được enhance bằng JavaScript để có nút sao chép và màu cú pháp nhẹ. Không cần bọc tay từng block nếu không có nhu cầu riêng.
 - Mục lục bài viết và permalink heading được enhance bằng `initArticleToc()`. Nếu sửa logic này, phải kiểm tra bài dài có nhiều heading và bài ngắn có ít heading.

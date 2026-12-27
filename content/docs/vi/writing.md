@@ -1,7 +1,8 @@
 ---
 title: Cách viết bài bằng Markdown
 description: Thêm trang Wiki, Docs hoặc Blog bằng file Markdown trong repository.
-category: Biên tập
+category: technology
+topics: [web]
 translationKey: writing
 order: 10
 ---
@@ -18,7 +19,8 @@ Mỗi file bắt đầu bằng phần thông tin giữa hai dòng `---`.
 title: Tên trang
 description: Một câu mô tả trang.
 translationKey: ten-trang
-category: Chủ đề
+category: technology
+topics: [web]
 order: 20
 ---
 ```
@@ -26,6 +28,12 @@ order: 20
 ## Viết và dịch
 
 Viết nội dung bên dưới phần thông tin. Dùng `##` và `###` cho đề mục. Bản tiếng Anh nằm trong thư mục `en` tương ứng và dùng cùng `translationKey` để nối hai trang.
+
+## Chọn danh mục và chủ đề
+
+Mỗi trang có một mã `category` và có thể có nhiều mã `topics`. Danh sách mã nằm trong `lib/taxonomy.js`. Dùng cùng mã cho cả hai bản ngôn ngữ để bộ lọc hoạt động nhất quán.
+
+Với bài HTML cũ, danh mục được khai báo trong `lib/content-catalog.js`. Khi thêm bài HTML, cập nhật bảng `blogTaxonomy` theo slug tiếng Việt.
 
 ## Xem trên máy
 

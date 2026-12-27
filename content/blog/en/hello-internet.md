@@ -3,7 +3,8 @@ title: Hello internet, I rebuilt this little home.
 description: Bookmarks are easy to forget, folders are easy to lose, but words tend to stay around longer.
 translationKey: hello-internet
 path: /en/posts/hello-internet/
-category: Journal
+category: personal
+topics: [personal-notes, web]
 date: "2026-06-29"
 order: 10
 ---

@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Button } from "./ui/button.jsx";
-import { Input } from "./ui/input.jsx";
+import { SiteSearch } from "./content-search.jsx";
 
 function LanguageSwitch({ isEnglish, alternatePath }) {
   const query = isEnglish
@@ -162,59 +162,6 @@ function SiteHeader({ isEnglish, alternatePath }) {
   );
 }
 
-function SiteSearch({ isEnglish }) {
-  const label = isEnglish ? "Search" : "Tìm kiếm";
-  const placeholder = isEnglish
-    ? "Search writing and topics..."
-    : "Tìm bài viết, chủ đề, từ khóa...";
-
-  return (
-    <section
-      className="site-search shell relative z-10 grid grid-cols-[minmax(240px,0.72fr)_minmax(0,1fr)] items-start gap-[22px] border-b border-line bg-paper-glass py-[14px] max-[740px]:grid-cols-1 max-[740px]:gap-[14px]"
-      aria-label={isEnglish ? "Site-wide search" : "Tìm kiếm toàn trang"}
-    >
-      <form
-        className="site-search-box grid min-w-0 grid-cols-[minmax(0,1fr)_42px] gap-2"
-        role="search"
-        data-site-search-form
-        toolname={isEnglish ? undefined : "search_nhanaz_site"}
-        tooldescription={isEnglish
-          ? "Search public writing, projects, and notes on nhanaz.io.vn."
-          : "Tìm kiếm bài viết, dự án và ghi chép public trên nhanaz.io.vn."}
-      >
-        <label
-          className="col-span-2 text-[11px] font-bold tracking-[0.08em] text-muted"
-          htmlFor="site-search-input"
-        >
-          {label}
-        </label>
-        <Input
-          className="col-start-1 row-start-2 min-h-[42px] w-full px-3 py-[9px] text-ink placeholder:text-placeholder focus-visible:border-ink"
-          id="site-search-input"
-          name="query"
-          type="search"
-          autoComplete="off"
-          placeholder={placeholder}
-          toolparamdescription={isEnglish
-            ? "The keyword to search across public content on nhanaz.io.vn."
-            : "Từ khóa cần tìm trong nội dung công khai trên nhanaz.io.vn."}
-          data-site-search
-        />
-        <Button
-          className="site-search-submit col-start-2 row-start-2 size-[42px] p-0"
-          type="submit"
-          aria-label={isEnglish ? "Open first result" : "Mở kết quả đầu tiên"}
-          data-site-search-submit
-          disabled
-        >
-          →
-        </Button>
-      </form>
-      <div className="site-search-results" data-site-search-results hidden />
-    </section>
-  );
-}
-
 function CollectionNav({ isEnglish }) {
   const prefix = isEnglish ? "/en" : "";
   return (
@@ -263,7 +210,7 @@ export function SiteShell({ isEnglish, alternatePath, children }) {
     <>
       <SiteHeader isEnglish={isEnglish} alternatePath={alternatePath} />
       <CollectionNav isEnglish={isEnglish} />
-      <SiteSearch isEnglish={isEnglish} />
+      <SiteSearch locale={isEnglish ? "en" : "vi"} />
       {children}
       <SiteFooter isEnglish={isEnglish} />
     </>

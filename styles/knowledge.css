@@ -143,7 +143,7 @@
   font-weight: 500;
 }
 
-.knowledge-list a {
+.knowledge-list > a {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -154,7 +154,7 @@
   text-decoration: none;
 }
 
-.knowledge-list a:hover strong {
+.knowledge-list > a:hover strong {
   text-decoration: underline;
   text-underline-offset: 3px;
 }

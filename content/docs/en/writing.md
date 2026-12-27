@@ -1,7 +1,8 @@
 ---
 title: Writing in Markdown
 description: Add Wiki, Docs, or Blog pages using Markdown files in the repository.
-category: Editing
+category: technology
+topics: [web]
 translationKey: writing
 order: 10
 ---
@@ -18,7 +19,8 @@ Each file starts with metadata between two lines of `---`.
 title: Page title
 description: A sentence describing the page.
 translationKey: page-name
-category: Topic
+category: technology
+topics: [web]
 order: 20
 ---
 ```
@@ -26,6 +28,12 @@ order: 20
 ## Write and translate
 
 Write the content below the frontmatter. Use `##` and `###` for sections. Put the Vietnamese version in the corresponding `vi` directory and use the same `translationKey` to connect the pages.
+
+## Choose a category and topics
+
+Each page has one `category` ID and can have several `topics` IDs. Find the IDs in `lib/taxonomy.js`. Use the same IDs in both languages so filters stay consistent.
+
+For older HTML posts, categories are listed in `lib/content-catalog.js`. Add new HTML posts to `blogTaxonomy` using the Vietnamese slug.
 
 ## Preview locally
 

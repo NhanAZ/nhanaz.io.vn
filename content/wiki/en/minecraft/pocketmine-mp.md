@@ -1,7 +1,8 @@
 ---
 title: PocketMine-MP
 description: A short overview of the open-source server software for Minecraft Bedrock.
-category: Minecraft
+category: technology
+topics: [minecraft, pocketmine, open-source]
 translationKey: pocketmine-mp
 order: 10
 ---

@@ -1,7 +1,8 @@
 ---
 title: PocketMine-MP
 description: Tổng quan ngắn về phần mềm server mã nguồn mở cho Minecraft Bedrock.
-category: Minecraft
+category: technology
+topics: [minecraft, pocketmine, open-source]
 translationKey: pocketmine-mp
 order: 10
 ---

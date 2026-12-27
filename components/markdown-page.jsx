@@ -1,4 +1,6 @@
 import Head from "next/head";
+import { CollectionExplorer } from "./content-search.jsx";
+import { categories, topics, labelFor } from "../lib/taxonomy.js";
 
 const origin = "https://nhanaz.io.vn";
 const themeInit = `(() => {
@@ -32,7 +34,7 @@ function CollectionSidebar({ page, english }) {
       {node.entry ? (
         <a href={node.entry.url} aria-current={node.entry.url === page.url ? "page" : undefined}>{node.entry.title}</a>
       ) : (
-        <p>{node.children.values().next().value.entry?.category || node.segment.replaceAll("-", " ")}</p>
+        <p>{topics[node.segment] ? labelFor(topics, node.segment, english ? "en" : "vi") : node.segment.replaceAll("-", " ")}</p>
       )}
       {node.children.size > 0 && <div className="knowledge-nav-children">{renderTree(node.children)}</div>}
     </div>
@@ -55,7 +57,7 @@ function CollectionSidebar({ page, english }) {
   );
 }
 
-export function MarkdownPage({ page, locale }) {
+export function MarkdownPage({ page, locale, catalog }) {
   const english = locale === "en";
   const canonical = origin + page.url;
   const other = page.alternatePath;
@@ -102,7 +104,7 @@ export function MarkdownPage({ page, locale }) {
             <header className="article-header">
               <div className="article-meta">
                 <span>Blog</span>
-                <ul><li>{page.date}</li><li>{page.category}</li><li>{page.minutes} {english ? "min read" : "phút đọc"}</li></ul>
+                <ul><li>{page.date}</li><li>{labelFor(categories, page.category, locale)}</li><li>{page.minutes} {english ? "min read" : "phút đọc"}</li></ul>
               </div>
               <div className="article-title"><h1>{page.title}</h1><p>{page.description}</p></div>
             </header>
@@ -110,6 +112,10 @@ export function MarkdownPage({ page, locale }) {
               <aside className="article-rail"><a className="text-link" href={english ? "/en/blog/" : "/blog/"}>← {english ? "All writing" : "Tất cả bài viết"}</a></aside>
               <div className="prose" dangerouslySetInnerHTML={{ __html: page.html }} />
             </div>
+            <nav className="article-topics" aria-label={english ? "Article topics" : "Chủ đề bài viết"}>
+              {page.category && <a href={`${english ? "/en" : ""}/search/?category=${page.category}`}>{labelFor(categories, page.category, locale)}</a>}
+              {page.topics.map((id) => <a key={id} href={`${english ? "/en" : ""}/search/?topic=${id}`}>{labelFor(topics, id, locale)}</a>)}
+            </nav>
           </article>
         </main>
       ) : (
@@ -117,7 +123,7 @@ export function MarkdownPage({ page, locale }) {
           <CollectionSidebar page={page} english={english} />
           <article className="knowledge-article">
             <header className="knowledge-heading">
-              <p>{page.kind === "wiki" ? "Wiki" : "Docs"}{page.category ? ` - ${page.category}` : ""}</p>
+              <p>{page.kind === "wiki" ? "Wiki" : "Docs"}{page.category ? ` - ${labelFor(categories, page.category, locale)}` : ""}</p>
               <h1>{page.title}</h1>
               <div>{page.description}</div>
             </header>
@@ -128,10 +134,9 @@ export function MarkdownPage({ page, locale }) {
             {page.isIndex && entries.length > 0 && (
               <section className="knowledge-list">
                 <h2>{english ? "Pages" : "Các trang"}</h2>
-                {entries.map((entry) => (
+                {catalog ? <CollectionExplorer entries={catalog} locale={locale} kind={page.kind} /> : entries.map((entry) => (
                   <a href={entry.url} key={entry.url}>
-                    <span><strong>{entry.title}</strong><small>{entry.description}</small></span>
-                    <span aria-hidden="true">↗</span>
+                    <span><strong>{entry.title}</strong><small>{entry.description}</small></span><span aria-hidden="true">↗</span>
                   </a>
                 ))}
               </section>

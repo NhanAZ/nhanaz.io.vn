@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { markdownSearchIndex } from "../lib/markdown-content.js";
+import { contentCatalog } from "../lib/content-catalog.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const output = path.join(root, "public");
@@ -51,10 +51,7 @@ for (const relativePath of ["api/llms.txt", "api/llms.txt.md"]) {
 }
 
 fs.copyFileSync(path.join(root, "agent.md"), path.join(output, "AGENTS.md"));
-fs.writeFileSync(
-  path.join(output, "assets", "js", "markdown-index.js"),
-  "window.NHANAZ_MARKDOWN_INDEX = " + JSON.stringify(markdownSearchIndex()).replace(/</g, "\\u003c") + ";\n",
-);
+fs.writeFileSync(path.join(output, "search-index.json"), JSON.stringify(contentCatalog()));
 
 if (!fs.existsSync(path.join(output, "sitemap.xml"))) {
   throw new Error("Generated public assets are missing sitemap.xml");

@@ -2,7 +2,8 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { StaticPage } from "../../components/static-page.jsx";
-import { addMarkdownBlogEntries, markdownPaths, markdownPageFor } from "../../lib/markdown-content.js";
+import { markdownPaths, markdownPageFor } from "../../lib/markdown-content.js";
+import { addArticleTopics, catalogSummaries, contentCatalog } from "../../lib/content-catalog.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const sourceRoot = path.join(root, "en");
@@ -72,7 +73,10 @@ export async function getStaticProps(context) {
   const segments = context.params.slug || [];
   const markdownPage = markdownPageFor("/en/" + segments.join("/") + "/", "en");
   if (markdownPage) {
-    return { props: { markdownPage, locale: "en", hasSiteShell: true, alternatePath: markdownPage.alternatePath } };
+    const catalogView = markdownPage.isIndex && markdownPage.kind !== "blog"
+      ? { kind: markdownPage.kind, entries: catalogSummaries(contentCatalog().filter((entry) => entry.locale === "en" && entry.kind === markdownPage.kind)) }
+      : null;
+    return { props: { markdownPage, catalogView, locale: "en", hasSiteShell: true, alternatePath: markdownPage.alternatePath } };
   }
   const sourceDirectory = path.resolve(sourceRoot, ...segments);
   const relativePath = path.relative(sourceRoot, sourceDirectory);
@@ -83,6 +87,9 @@ export async function getStaticProps(context) {
   const sourcePath = path.join(sourceDirectory, "index.html");
   if (!fs.existsSync(sourcePath)) return { notFound: true };
   const page = extractPage(fs.readFileSync(sourcePath, "utf8"));
-  if (segments.join("/") === "blog") page.contentHtml = addMarkdownBlogEntries(page.contentHtml, "en");
-  return { props: page };
+  if (segments[0] === "posts") page.contentHtml = addArticleTopics(page.contentHtml, "/en/" + segments.join("/") + "/", "en");
+  const catalogView = segments.join("/") === "blog"
+    ? { kind: "blog", entries: catalogSummaries(contentCatalog().filter((entry) => entry.locale === "en" && entry.kind === "blog")) }
+    : null;
+  return { props: { ...page, catalogView } };
 }

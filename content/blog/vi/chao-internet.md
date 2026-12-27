@@ -3,7 +3,8 @@ title: Chào internet, mình dựng lại căn nhà này.
 description: Vì bookmark thì dễ quên, thư mục thì dễ mất, còn điều đã viết thành lời thường ở lại lâu hơn.
 translationKey: hello-internet
 path: /posts/chao-internet/
-category: Nhật ký
+category: personal
+topics: [personal-notes, web]
 date: "2026-06-29"
 order: 10
 ---
