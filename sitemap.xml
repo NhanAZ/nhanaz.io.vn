@@ -552,4 +552,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/posts/what-eleven-bedrock-tools-taught-me/" />
     <lastmod>2026-12-27</lastmod>
   </url>
+  <url>
+    <loc>https://nhanaz.io.vn/posts/tu-loi-bedrock-den-bo-kiem-thu-lap-lai/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/posts/tu-loi-bedrock-den-bo-kiem-thu-lap-lai/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/posts/from-a-bedrock-bug-to-a-repeatable-test/" />
+    <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://nhanaz.io.vn/en/posts/from-a-bedrock-bug-to-a-repeatable-test/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/posts/tu-loi-bedrock-den-bo-kiem-thu-lap-lai/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/posts/from-a-bedrock-bug-to-a-repeatable-test/" />
+    <lastmod>2026-12-27</lastmod>
+  </url>
 </urlset>

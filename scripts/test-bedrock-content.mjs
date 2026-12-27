@@ -1,0 +1,40 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import { readMarkdownPages } from "../lib/markdown-content.js";
+import { contentCatalog } from "../lib/content-catalog.js";
+import { prepareSearch, searchPrepared } from "../lib/taxonomy.js";
+
+const pages = readMarkdownPages();
+const cluster = pages.filter(page => page.url.includes("/wiki/minecraft/bedrock/")
+  || (page.kind === "blog" && page.topics.includes("bedrock")));
+const urls = new Set(contentCatalog().map(entry => entry.url));
+const sitemap = fs.readFileSync("sitemap.xml", "utf8");
+
+test("Bedrock pages have matching translations and pinned sources", () => {
+  assert.equal(cluster.length, 48);
+  for (const page of cluster) {
+    const alternate = pages.filter(other => other.kind === page.kind
+      && other.translationKey === page.translationKey && other.locale !== page.locale);
+    assert.equal(alternate.length, 1, page.url);
+    assert.match(page.content, /github\.com\/NhanAZ\/BedrockEngineeringSuite\/blob\/[a-f0-9]{40}\/docs\//);
+    assert.ok(sitemap.includes(`<loc>https://nhanaz.io.vn${page.url}</loc>`), page.url);
+  }
+});
+
+test("Bedrock internal links resolve to catalog entries in the same language", () => {
+  for (const page of cluster) {
+    for (const [, target] of page.content.matchAll(/\]\((\/[^)#\s]+)\)/g)) {
+      assert.ok(urls.has(target), `${page.url} -> ${target}`);
+      assert.equal(target.startsWith("/en/"), page.locale === "en", target);
+    }
+  }
+});
+
+test("Bedrock topics and abbreviations are searchable", () => {
+  const index = prepareSearch(contentCatalog().filter(entry => entry.locale === "vi"));
+  for (const query of ["BES", "RakNet", "NBT", "Golem MCP"]) {
+    assert.ok(searchPrepared(index, query).some(({ entry }) =>
+      entry.url.startsWith("/wiki/minecraft/bedrock/")), query);
+  }
+});

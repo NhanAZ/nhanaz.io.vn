@@ -219,3 +219,4 @@ Other usernames associated with NhanAZ include NhânAZ, Ghast_Noob, GhastxNoob, 
 - [Golem và bài toán kiểm thử Minecraft bằng tác nhân tự động](https://nhanaz.io.vn/posts/golem-va-bai-toan-kiem-thu-minecraft/) - Hai cách quan sát hành vi server và giới hạn của từng cách kiểm thử.
 - [Một capture đáng tin cần lưu những gì?](https://nhanaz.io.vn/posts/mot-capture-dang-tin-can-luu-gi/) - Tính toàn vẹn, tính đầy đủ và nguồn gốc dữ liệu là những câu hỏi riêng.
 - [Mình học được gì khi so sánh 11 công cụ Bedrock](https://nhanaz.io.vn/posts/hoc-gi-khi-so-sanh-11-cong-cu-bedrock/) - So sánh công cụ theo phạm vi, giấy phép và bằng chứng giúp chọn việc nên làm tiếp.
+- [Từ một lỗi Bedrock đến bộ kiểm thử có thể lặp lại](https://nhanaz.io.vn/posts/tu-loi-bedrock-den-bo-kiem-thu-lap-lai/) - Cách đọc lịch sử sửa lỗi qua bằng chứng, điều kiện tái hiện và kiểm thử hồi quy.

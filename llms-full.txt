@@ -239,3 +239,4 @@ Nguyễn Thành Nhân, còn dùng tên NhanAZ, đã tốt nghiệp ngành Công 
 - [Golem and automated Minecraft testing](https://nhanaz.io.vn/en/posts/golem-and-minecraft-testing/) - Two ways to observe server behavior and the limits of each test.
 - [What does a reliable capture need to retain?](https://nhanaz.io.vn/en/posts/what-a-reliable-capture-needs/) - Integrity, completeness and provenance are separate questions.
 - [What I learned comparing eleven Bedrock tools](https://nhanaz.io.vn/en/posts/what-eleven-bedrock-tools-taught-me/) - Comparing scope, licenses and evidence helps determine what to build next.
+- [From a Bedrock bug to a repeatable test](https://nhanaz.io.vn/en/posts/from-a-bedrock-bug-to-a-repeatable-test/) - Reading a fix history through evidence, reproduction conditions and regression tests.
