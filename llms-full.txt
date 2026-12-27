@@ -229,3 +229,4 @@ Nguyễn Thành Nhân, còn dùng tên NhanAZ, đã tốt nghiệp ngành Công 
 - [Capture analysis and export](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/analysis/) - Choosing outputs for inspection, verification and storage after a Bedrock session.
 - [Golem](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/golem/) - Testing behavior on a controlled server with Golem.
 - [Golem Network](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/golem-network/) - Real Bedrock connections and the scope of network testing.
+- [Golem MCP](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/golem-mcp/) - The local MCP interface for controlling and querying Golem.
