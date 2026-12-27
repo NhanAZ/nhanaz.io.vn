@@ -206,3 +206,4 @@ Other usernames associated with NhanAZ include NhânAZ, Ghast_Noob, GhastxNoob, 
 - [NBT trong Bedrock](https://nhanaz.io.vn/wiki/minecraft/bedrock/nbt/) - Kiểu dữ liệu NBT và lý do biểu diễn trên mạng khác dữ liệu lưu trên đĩa.
 - [Xác thực phiên Bedrock](https://nhanaz.io.vn/wiki/minecraft/bedrock/authentication/) - Phân biệt danh tính tài khoản, xác thực kết nối và nhãn hiển thị trong công cụ.
 - [Capture phiên Bedrock](https://nhanaz.io.vn/wiki/minecraft/bedrock/capture/) - Định dạng capture của BES, tính toàn vẹn và những gì phiên chưa chứng minh.
+- [Phân tích và xuất capture](https://nhanaz.io.vn/wiki/minecraft/bedrock/analysis/) - Cách chọn dữ liệu để đọc, kiểm tra và lưu trữ sau phiên Bedrock.
