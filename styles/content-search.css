@@ -7,10 +7,26 @@
 
 .content-search-inner {
   position: relative;
-  width: min(100%, 440px);
+  width: 100%;
 }
 
-.content-search form,
+.content-search form {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(130px, 1fr) minmax(130px, 1fr) auto;
+  align-items: end;
+  gap: 8px 12px;
+}
+
+.content-search form.has-sort {
+  grid-template-columns: minmax(0, 2fr) repeat(3, minmax(120px, 1fr)) auto;
+}
+
+.site-search-query {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+}
+
 .explorer-controls label {
   display: grid;
   gap: 6px;
@@ -24,12 +40,6 @@
   color: var(--muted);
   font-size: 12px;
   font-weight: 700;
-}
-
-.content-search-field {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 42px;
-  gap: 8px;
 }
 
 .content-search input,
@@ -67,15 +77,45 @@
   cursor: default;
 }
 
+.content-search .search-submit {
+  min-height: 42px;
+  padding: 8px 14px;
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.content-search .search-submit:hover,
+.content-search .search-submit:focus-visible {
+  border-color: var(--ink);
+  background: var(--soft);
+}
+
 .search-dropdown {
   position: absolute;
   top: calc(100% + 8px);
   left: 0;
-  width: 100%;
+  width: min(100%, 440px);
   max-height: min(65vh, 520px);
   overflow: auto;
   border: 1px solid var(--line);
   background: var(--paper);
+}
+
+@media (max-width: 740px) {
+  .content-search form,
+  .content-search form.has-sort {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .site-search-query {
+    grid-column: 1 / -1;
+  }
+
+  .content-search .search-submit {
+    grid-column: 1 / -1;
+    justify-self: start;
+  }
 }
 
 .search-option,
@@ -210,15 +250,27 @@
 }
 
 .filter-select-option {
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 20px;
   align-items: center;
-  justify-content: space-between;
-  gap: 8px;
+  gap: 12px;
   min-height: 38px;
-  padding: 7px 10px;
+  padding: 7px 14px;
   font-size: 15px;
   line-height: 1.35;
   cursor: pointer;
+}
+
+.filter-select-option-label {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.filter-select-check {
+  display: grid;
+  width: 20px;
+  height: 20px;
+  place-items: center;
 }
 
 .filter-select-option[data-active="true"] {
@@ -271,6 +323,13 @@
   margin: 0;
   color: var(--muted);
   font-size: 14px;
+}
+
+.explorer-summary a {
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .explorer-results {

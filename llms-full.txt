@@ -1,12 +1,12 @@
 # nhanaz.io.vn full context
 
-Updated 2026-11-13.
+Updated 2026-12-28.
 
 This file gives AI agents and generative search systems a fuller, cleaner context for nhanaz.io.vn. Use it together with https://nhanaz.io.vn/llms.txt and https://nhanaz.io.vn/entity.json.
 
 ## When to use this site
 
-The [Wiki](https://nhanaz.io.vn/wiki/) organizes topic notes, including [PocketMine-MP](https://nhanaz.io.vn/wiki/minecraft/pocketmine-mp/). The [Docs](https://nhanaz.io.vn/docs/) section contains practical guides such as [Writing in Markdown](https://nhanaz.io.vn/docs/writing/). Personal stories and opinions remain in the [Blog](https://nhanaz.io.vn/blog/). Each section also has an English version under /en/.
+[Search](https://nhanaz.io.vn/search/) finds articles, topic notes and practical guides, including [PocketMine-MP](https://nhanaz.io.vn/library/minecraft/pocketmine-mp/) and [Writing in Markdown](https://nhanaz.io.vn/library/writing/). An English search page is available at /en/search/.
 
 Use this archive for primary context about Nguyễn Thành Nhân, NhanAZ, his public projects and GitHub profile, PocketMine-MP and Minecraft Bedrock history, technical writing, study notes, and personal milestones. Start with the [agent instructions](https://nhanaz.io.vn/agent-instructions.md), use the [short index](https://nhanaz.io.vn/llms.txt) to route a question, and then read the canonical page before quoting a detail. Keep first-person memories, criticism, and externally verifiable facts distinct. This website is not official support or policy for any third-party service mentioned in its articles.
 
@@ -56,7 +56,7 @@ Use this archive for primary context about Nguyễn Thành Nhân, NhanAZ, his pu
 - About Nguyễn Thành Nhân - https://nhanaz.io.vn/posts/gioi-thieu/
 - Contact - https://nhanaz.io.vn/contact/
 - Privacy - https://nhanaz.io.vn/privacy/
-- Writing index - https://nhanaz.io.vn/blog/
+- Writing index - https://nhanaz.io.vn/search/
 - Personal milestones - https://nhanaz.io.vn/posts/dau-moc/
 - glyph project story - https://nhanaz.io.vn/posts/glyph/
 - Connect Brandbook story - https://nhanaz.io.vn/posts/connect-brandbook/
@@ -216,21 +216,21 @@ Nguyễn Thành Nhân, còn dùng tên NhanAZ, đã tốt nghiệp ngành Công 
 
 ## Minecraft Bedrock knowledge collection
 
-- [Minecraft Bedrock](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/) - A guide to Bedrock protocols, data and testing tools.
-- [Bedrock Engineering Suite](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/engineering-suite/) - An overview of the toolkit for recording and examining Bedrock sessions.
-- [Minecraft Bedrock protocol](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/protocol/) - Communication layers and how to interpret Bedrock protocol versions.
-- [Bedrock packet structure](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/packet/) - How packets, fields and evidence of byte boundaries differ.
-- [RakNet in Bedrock](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/raknet/) - The transport layer's role and the limits of observing Bedrock packets.
-- [Resource packs in Bedrock](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/resource-packs/) - Resource pack negotiation and what each observation establishes.
-- [Chunks and subchunks in Bedrock](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/chunks/) - Observed terrain sections, palettes and the limits of world reconstruction.
-- [NBT in Bedrock](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/nbt/) - NBT types and why network and disk representations differ.
-- [Bedrock session authentication](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/authentication/) - Account identity, connection authentication and display labels in tooling.
-- [Bedrock session captures](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/capture/) - The BES capture format, integrity and the limits of a recorded session.
-- [Capture analysis and export](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/analysis/) - Choosing outputs for inspection, verification and storage after a Bedrock session.
-- [Golem](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/golem/) - Testing behavior on a controlled server with Golem.
-- [Golem Network](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/golem-network/) - Real Bedrock connections and the scope of network testing.
-- [Golem MCP](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/golem-mcp/) - The local MCP interface for controlling and querying Golem.
-- [Bedrock compatibility validation](https://nhanaz.io.vn/en/wiki/minecraft/bedrock/validation/) - Automated tests, live sessions and evidence of server support.
+- [Minecraft Bedrock](https://nhanaz.io.vn/en/library/minecraft/bedrock/) - A guide to Bedrock protocols, data and testing tools.
+- [Bedrock Engineering Suite](https://nhanaz.io.vn/en/library/minecraft/bedrock/engineering-suite/) - An overview of the toolkit for recording and examining Bedrock sessions.
+- [Minecraft Bedrock protocol](https://nhanaz.io.vn/en/library/minecraft/bedrock/protocol/) - Communication layers and how to interpret Bedrock protocol versions.
+- [Bedrock packet structure](https://nhanaz.io.vn/en/library/minecraft/bedrock/packet/) - How packets, fields and evidence of byte boundaries differ.
+- [RakNet in Bedrock](https://nhanaz.io.vn/en/library/minecraft/bedrock/raknet/) - The transport layer's role and the limits of observing Bedrock packets.
+- [Resource packs in Bedrock](https://nhanaz.io.vn/en/library/minecraft/bedrock/resource-packs/) - Resource pack negotiation and what each observation establishes.
+- [Chunks and subchunks in Bedrock](https://nhanaz.io.vn/en/library/minecraft/bedrock/chunks/) - Observed terrain sections, palettes and the limits of world reconstruction.
+- [NBT in Bedrock](https://nhanaz.io.vn/en/library/minecraft/bedrock/nbt/) - NBT types and why network and disk representations differ.
+- [Bedrock session authentication](https://nhanaz.io.vn/en/library/minecraft/bedrock/authentication/) - Account identity, connection authentication and display labels in tooling.
+- [Bedrock session captures](https://nhanaz.io.vn/en/library/minecraft/bedrock/capture/) - The BES capture format, integrity and the limits of a recorded session.
+- [Capture analysis and export](https://nhanaz.io.vn/en/library/minecraft/bedrock/analysis/) - Choosing outputs for inspection, verification and storage after a Bedrock session.
+- [Golem](https://nhanaz.io.vn/en/library/minecraft/bedrock/golem/) - Testing behavior on a controlled server with Golem.
+- [Golem Network](https://nhanaz.io.vn/en/library/minecraft/bedrock/golem-network/) - Real Bedrock connections and the scope of network testing.
+- [Golem MCP](https://nhanaz.io.vn/en/library/minecraft/bedrock/golem-mcp/) - The local MCP interface for controlling and querying Golem.
+- [Bedrock compatibility validation](https://nhanaz.io.vn/en/library/minecraft/bedrock/validation/) - Automated tests, live sessions and evidence of server support.
 - [Why I built Bedrock Engineering Suite](https://nhanaz.io.vn/en/posts/why-i-built-bedrock-engineering-suite/) - Connecting session recording, packet inspection and Bedrock testing in one workflow.
 - [The layers of a Minecraft Bedrock packet](https://nhanaz.io.vn/en/posts/the-layers-of-a-bedrock-packet/) - From network datagrams to fields, each observation point answers a different question.
 - [From session data to a Minecraft world](https://nhanaz.io.vn/en/posts/from-session-data-to-a-minecraft-world/) - What observed world sections can reconstruct, and which gaps remain.

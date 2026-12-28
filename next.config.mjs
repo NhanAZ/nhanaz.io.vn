@@ -5,6 +5,20 @@ const vercelConfig = JSON.parse(
 
 const nextConfig = {
   trailingSlash: true,
+  async redirects() {
+    return [
+      { source: "/docs/llms.txt", destination: "/llms.txt", permanent: true },
+      ...["", "/en"].flatMap((prefix) => [
+        { source: `${prefix}/library`, destination: `${prefix}/search/`, permanent: true },
+        ...["blog", "wiki", "docs"].map((section) => ({
+          source: `${prefix}/${section}`, destination: `${prefix}/search/`, permanent: true,
+        })),
+        ...["wiki", "docs"].map((section) => ({
+          source: `${prefix}/${section}/:path*`, destination: `${prefix}/library/:path*/`, permanent: true,
+        })),
+      ]),
+    ];
+  },
   async rewrites() {
     return vercelConfig.rewrites || [];
   },

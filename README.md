@@ -1,6 +1,6 @@
 # nhanaz.io.vn
 
-Personal wiki, docs, blog, and portfolio. Built with Next.js, React, Tailwind CSS, and shadcn/ui, validated with GitHub Actions, and deployed through Vercel's Git integration. New collection pages are authored in Markdown and generated at build time. Existing HTML pages remain available.
+Personal library and portfolio. Built with Next.js, React, Tailwind CSS, and shadcn/ui, validated with GitHub Actions, and deployed through Vercel's Git integration. Articles, notes and guides share one library. New pages are authored in Markdown and generated at build time. Existing HTML pages remain available.
 
 ## Public machine-readable resources
 
@@ -25,7 +25,7 @@ Then open `http://localhost:3000`.
 
 ## Add a Markdown page
 
-Place a file in `content/wiki/vi/`, `content/docs/vi/`, or `content/blog/vi/`. Use nested folders for the navigation tree and `index.md` for a folder landing page. Add the English file under the corresponding `en` directory with the same `translationKey`.
+Place a file in `content/library/vi/`. Use nested folders for related topics and `index.md` for a folder landing page. Add the English file under `content/library/en/` with the same `translationKey`.
 
 ```yaml
 ---

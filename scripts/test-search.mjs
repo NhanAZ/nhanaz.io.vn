@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { contentCatalog } from "../lib/content-catalog.js";
+import { contentCatalog, libraryEntries } from "../lib/content-catalog.js";
+import nextConfig from "../next.config.mjs";
 import { categories, topics, normalizeSearch, prepareSearch, searchPrepared } from "../lib/taxonomy.js";
 
 const catalog = contentCatalog();
@@ -13,7 +14,7 @@ test("Vietnamese search ignores accents and punctuation", () => {
 });
 
 test("topic aliases and minor typos find relevant pages", () => {
-  assert.ok(searchPrepared(index, "pmmp").some(({ entry }) => entry.url === "/wiki/minecraft/pocketmine-mp/"));
+  assert.ok(searchPrepared(index, "pmmp").some(({ entry }) => entry.url === "/library/minecraft/pocketmine-mp/"));
   assert.ok(searchPrepared(index, "pocktemine").some(({ entry }) => entry.topics.includes("pocketmine")));
 });
 
@@ -34,4 +35,31 @@ test("catalog uses known IDs and has unique URLs in each language", () => {
   }
   assert.equal(vi.filter((entry) => entry.kind === "blog").length,
     catalog.filter((entry) => entry.locale === "en" && entry.kind === "blog").length);
+});
+
+test("the library combines articles, notes and guides in both languages", () => {
+  for (const locale of ["vi", "en"]) {
+    const entries = libraryEntries(locale);
+    for (const kind of ["blog", "wiki", "docs"]) {
+      assert.ok(entries.some((entry) => entry.kind === kind), `${locale}: ${kind}`);
+    }
+    assert.ok(entries.every((entry) => entry.url !== `${locale === "en" ? "/en" : ""}/library/`));
+    assert.deepEqual(libraryEntries(locale, true).map((entry) => entry.url), entries.map((entry) => entry.url));
+  }
+});
+
+test("old collection indexes redirect to search", async () => {
+  const redirects = await nextConfig.redirects();
+  for (const prefix of ["", "/en"]) {
+    for (const section of ["wiki", "docs", "blog"]) {
+      assert.ok(redirects.some((redirect) => redirect.source === `${prefix}/${section}`
+        && redirect.destination === `${prefix}/search/` && redirect.permanent));
+    }
+    assert.ok(redirects.some((redirect) => redirect.source === `${prefix}/library`
+      && redirect.destination === `${prefix}/search/` && redirect.permanent));
+    for (const section of ["wiki", "docs"]) {
+      assert.ok(redirects.some((redirect) => redirect.source === `${prefix}/${section}/:path*`
+        && redirect.destination === `${prefix}/library/:path*/` && redirect.permanent));
+    }
+  }
 });

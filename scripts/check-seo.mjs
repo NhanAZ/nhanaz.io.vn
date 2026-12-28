@@ -367,9 +367,8 @@ const readLocalPage = (relativePath) => {
 };
 
 const validateBlogReadingTimes = async (readPage, sourceLabel) => {
-  for (const archiveUrl of [`${baseUrl}/blog/`, `${baseUrl}/en/blog/`]) {
-    const archivePath = routeToFile(archiveUrl);
-    const archiveHtml = await readPage(archivePath, archiveUrl);
+  for (const locale of ["vi", "en"]) {
+    const archiveHtml = fs.readFileSync(path.join(root, "content", "legacy", `blog-${locale}.txt`), "utf8");
     const entryMatches = archiveHtml.matchAll(/(<a\s+[^>]*>)([\s\S]*?)<\/a>/gi);
 
     for (const [, openingTag, body] of entryMatches) {

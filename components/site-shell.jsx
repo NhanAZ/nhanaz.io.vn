@@ -16,6 +16,12 @@ function LanguageSwitch({ isEnglish, alternatePath }) {
 
     target.searchParams.delete("q");
     if (searchQuery) target.searchParams.set("q", searchQuery);
+    if (window.location.pathname.endsWith("/search/")) {
+      const current = new URLSearchParams(window.location.search);
+      for (const key of ["category", "topic", "sort"]) {
+        if (current.has(key)) target.searchParams.set(key, current.get(key));
+      }
+    }
 
     const targetPath = target.pathname + target.search + target.hash;
     event.currentTarget.href = targetPath;
@@ -160,17 +166,6 @@ function SiteHeader({ isEnglish, alternatePath }) {
   );
 }
 
-function CollectionNav({ isEnglish }) {
-  const prefix = isEnglish ? "/en" : "";
-  return (
-    <nav className="collection-nav shell" aria-label={isEnglish ? "Content collections" : "Kho nội dung"}>
-      <a href={prefix + "/wiki/"}>Wiki</a>
-      <a href={prefix + "/docs/"}>Docs</a>
-      <a href={prefix + "/blog/"}>Blog</a>
-    </nav>
-  );
-}
-
 function SiteFooter({ isEnglish }) {
   return (
     <footer className="site-footer shell mt-0 bg-inverse-bg text-inverse-text">
@@ -207,7 +202,6 @@ export function SiteShell({ isEnglish, alternatePath, children }) {
   return (
     <>
       <SiteHeader isEnglish={isEnglish} alternatePath={alternatePath} />
-      <CollectionNav isEnglish={isEnglish} />
       <SiteSearch locale={isEnglish ? "en" : "vi"} />
       {children}
       <SiteFooter isEnglish={isEnglish} />

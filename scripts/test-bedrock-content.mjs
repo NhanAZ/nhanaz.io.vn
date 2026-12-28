@@ -6,7 +6,7 @@ import { contentCatalog } from "../lib/content-catalog.js";
 import { prepareSearch, searchPrepared } from "../lib/taxonomy.js";
 
 const pages = readMarkdownPages();
-const cluster = pages.filter(page => page.url.includes("/wiki/minecraft/bedrock/")
+const cluster = pages.filter(page => page.url.includes("/library/minecraft/bedrock/")
   || (page.kind === "blog" && page.topics.includes("bedrock")));
 const urls = new Set(contentCatalog().map(entry => entry.url));
 const sitemap = fs.readFileSync("sitemap.xml", "utf8");
@@ -35,13 +35,13 @@ test("Bedrock topics and abbreviations are searchable", () => {
   const index = prepareSearch(contentCatalog().filter(entry => entry.locale === "vi"));
   for (const query of ["BES", "RakNet", "NBT", "Golem MCP"]) {
     assert.ok(searchPrepared(index, query).some(({ entry }) =>
-      entry.url.startsWith("/wiki/minecraft/bedrock/")), query);
+      entry.url.startsWith("/library/minecraft/bedrock/")), query);
   }
 });
 
 test("Markdown tables have a keyboard-accessible scroll container", () => {
-  const vi = markdownPageFor("/wiki/minecraft/bedrock/engineering-suite/", "vi").html;
-  const en = markdownPageFor("/en/wiki/minecraft/bedrock/engineering-suite/", "en").html;
+  const vi = markdownPageFor("/library/minecraft/bedrock/engineering-suite/", "vi").html;
+  const en = markdownPageFor("/en/library/minecraft/bedrock/engineering-suite/", "en").html;
   assert.match(vi, /class="prose-table-wrap" role="region" aria-label="Bảng có thể cuộn" tabindex="0"><table>/);
   assert.match(en, /class="prose-table-wrap" role="region" aria-label="Scrollable table" tabindex="0"><table>/);
 });

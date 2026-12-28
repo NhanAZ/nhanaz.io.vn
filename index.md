@@ -10,7 +10,7 @@ Personal website and archive of Nguyễn Thành Nhân, also known as NhanAZ.
 ## Use this site for
 
 - [Giới thiệu về Nguyễn Thành Nhân](https://nhanaz.io.vn/posts/gioi-thieu/)
-- [Writing](https://nhanaz.io.vn/blog/)
+- [Writing](https://nhanaz.io.vn/library/)
 - [Dấu mốc](https://nhanaz.io.vn/posts/dau-moc/)
 - [Connect Brandbook](https://nhanaz.io.vn/posts/connect-brandbook/)
 - [Câu chuyện về glyph](https://nhanaz.io.vn/posts/glyph/)

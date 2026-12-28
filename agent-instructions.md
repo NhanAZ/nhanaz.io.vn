@@ -38,7 +38,7 @@ Do not treat this personal site as a support channel, a legal opinion, a securit
 
 ## Public routes
 
-- [Writing index](https://nhanaz.io.vn/blog/)
+- [Search and filter](https://nhanaz.io.vn/search/)
 - [About Nguyễn Thành Nhân](https://nhanaz.io.vn/posts/gioi-thieu/)
 - [Personal milestones](https://nhanaz.io.vn/posts/dau-moc/)
 - [Connect Brandbook](https://nhanaz.io.vn/posts/connect-brandbook/)

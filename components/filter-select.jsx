@@ -118,7 +118,13 @@ export function FilterSelect({ label, value, options, onChange }) {
             aria-selected={option.value === value} data-active={index === active || undefined}
             className="filter-select-option" onPointerMove={() => setActive(index)}
             onMouseDown={(event) => event.preventDefault()} onClick={() => choose(index)}>
-            <span>{option.label}</span><span aria-hidden="true">{option.value === value ? "✓" : ""}</span>
+            <span className="filter-select-option-label">{option.label}</span>
+            <span className="filter-select-check" aria-hidden="true">
+              {option.value === value && <svg viewBox="0 0 16 16" width="16" height="16">
+                <path d="m3 8 3.5 3.5L13 4.5" fill="none" stroke="currentColor" strokeWidth="1.8"
+                  strokeLinecap="square" strokeLinejoin="miter" />
+              </svg>}
+            </span>
           </div>
         ))}
       </div>}

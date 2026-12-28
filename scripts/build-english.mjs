@@ -12,7 +12,6 @@ const pagePairs = [
   { vi: "/404.html", en: "/en/404.html" },
   { vi: "/contact/", en: "/en/contact/" },
   { vi: "/developers/", en: "/en/developers/" },
-  { vi: "/blog/", en: "/en/blog/" },
   { vi: "/posts/gioi-thieu/", en: "/en/posts/about-nhanaz/" },
   { vi: "/posts/dau-moc/", en: "/en/posts/milestones/" },
   { vi: "/posts/connect-brandbook/", en: "/en/posts/connect-brandbook/" },

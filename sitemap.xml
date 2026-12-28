@@ -7,12 +7,6 @@
     <lastmod>2026-11-13</lastmod>
   </url>
 <url>
-    <loc>https://nhanaz.io.vn/blog/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/blog/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/blog/" />
-    <lastmod>2026-11-13</lastmod>
-  </url>
-<url>
     <loc>https://nhanaz.io.vn/contact/</loc>
     <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/contact/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/contact/" />
@@ -28,12 +22,6 @@
     <loc>https://nhanaz.io.vn/en/</loc>
     <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/" />
-    <lastmod>2026-11-13</lastmod>
-  </url>
-<url>
-    <loc>https://nhanaz.io.vn/en/blog/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/blog/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/blog/" />
     <lastmod>2026-11-13</lastmod>
   </url>
 <url>
@@ -229,231 +217,207 @@
     <lastmod>2026-11-13</lastmod>
   </url>
 <url>
-    <loc>https://nhanaz.io.vn/wiki/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/" />
+    <loc>https://nhanaz.io.vn/library/minecraft/pocketmine-mp/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/library/minecraft/pocketmine-mp/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/library/minecraft/pocketmine-mp/" />
     <lastmod>2026-12-27</lastmod>
   </url>
 <url>
-    <loc>https://nhanaz.io.vn/en/wiki/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/" />
+    <loc>https://nhanaz.io.vn/en/library/minecraft/pocketmine-mp/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/library/minecraft/pocketmine-mp/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/library/minecraft/pocketmine-mp/" />
     <lastmod>2026-12-27</lastmod>
   </url>
 <url>
-    <loc>https://nhanaz.io.vn/wiki/minecraft/pocketmine-mp/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/minecraft/pocketmine-mp/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/minecraft/pocketmine-mp/" />
-    <lastmod>2026-12-27</lastmod>
+    <loc>https://nhanaz.io.vn/library/writing/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/library/writing/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/library/writing/" />
+    <lastmod>2026-12-28</lastmod>
   </url>
 <url>
-    <loc>https://nhanaz.io.vn/en/wiki/minecraft/pocketmine-mp/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/minecraft/pocketmine-mp/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/minecraft/pocketmine-mp/" />
-    <lastmod>2026-12-27</lastmod>
+    <loc>https://nhanaz.io.vn/en/library/writing/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/library/writing/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/library/writing/" />
+    <lastmod>2026-12-28</lastmod>
   </url>
-<url>
-    <loc>https://nhanaz.io.vn/docs/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/docs/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/docs/" />
-    <lastmod>2026-12-27</lastmod>
-  </url>
-<url>
-    <loc>https://nhanaz.io.vn/en/docs/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/docs/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/docs/" />
-    <lastmod>2026-12-27</lastmod>
-  </url>
-<url>
-    <loc>https://nhanaz.io.vn/docs/writing/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/docs/writing/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/docs/writing/" />
-    <lastmod>2026-12-27</lastmod>
-  </url>
-<url>
-    <loc>https://nhanaz.io.vn/en/docs/writing/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/docs/writing/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/docs/writing/" />
+  <url>
+    <loc>https://nhanaz.io.vn/library/minecraft/bedrock/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/library/minecraft/bedrock/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/library/minecraft/bedrock/" />
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://nhanaz.io.vn/wiki/minecraft/bedrock/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/minecraft/bedrock/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/minecraft/bedrock/" />
+    <loc>https://nhanaz.io.vn/en/library/minecraft/bedrock/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/library/minecraft/bedrock/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/library/minecraft/bedrock/" />
     <lastmod>2026-12-27</lastmod>
   </url>
   <url>
-    <loc>https://nhanaz.io.vn/en/wiki/minecraft/bedrock/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/minecraft/bedrock/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/minecraft/bedrock/" />
-    <lastmod>2026-12-27</lastmod>
-  </url>
-  <url>
-    <loc>https://nhanaz.io.vn/wiki/minecraft/bedrock/engineering-suite/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/minecraft/bedrock/engineering-suite/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/minecraft/bedrock/engineering-suite/" />
+    <loc>https://nhanaz.io.vn/library/minecraft/bedrock/engineering-suite/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/library/minecraft/bedrock/engineering-suite/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/library/minecraft/bedrock/engineering-suite/" />
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://nhanaz.io.vn/en/wiki/minecraft/bedrock/engineering-suite/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/minecraft/bedrock/engineering-suite/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/minecraft/bedrock/engineering-suite/" />
+    <loc>https://nhanaz.io.vn/en/library/minecraft/bedrock/engineering-suite/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/library/minecraft/bedrock/engineering-suite/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/library/minecraft/bedrock/engineering-suite/" />
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://nhanaz.io.vn/wiki/minecraft/bedrock/protocol/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/minecraft/bedrock/protocol/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/minecraft/bedrock/protocol/" />
+    <loc>https://nhanaz.io.vn/library/minecraft/bedrock/protocol/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/library/minecraft/bedrock/protocol/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/library/minecraft/bedrock/protocol/" />
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://nhanaz.io.vn/en/wiki/minecraft/bedrock/protocol/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/minecraft/bedrock/protocol/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/minecraft/bedrock/protocol/" />
+    <loc>https://nhanaz.io.vn/en/library/minecraft/bedrock/protocol/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/library/minecraft/bedrock/protocol/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/library/minecraft/bedrock/protocol/" />
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://nhanaz.io.vn/wiki/minecraft/bedrock/packet/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/minecraft/bedrock/packet/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/minecraft/bedrock/packet/" />
+    <loc>https://nhanaz.io.vn/library/minecraft/bedrock/packet/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/library/minecraft/bedrock/packet/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/library/minecraft/bedrock/packet/" />
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://nhanaz.io.vn/en/wiki/minecraft/bedrock/packet/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/minecraft/bedrock/packet/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/minecraft/bedrock/packet/" />
+    <loc>https://nhanaz.io.vn/en/library/minecraft/bedrock/packet/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/library/minecraft/bedrock/packet/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/library/minecraft/bedrock/packet/" />
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://nhanaz.io.vn/wiki/minecraft/bedrock/raknet/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/minecraft/bedrock/raknet/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/minecraft/bedrock/raknet/" />
+    <loc>https://nhanaz.io.vn/library/minecraft/bedrock/raknet/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/library/minecraft/bedrock/raknet/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/library/minecraft/bedrock/raknet/" />
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://nhanaz.io.vn/en/wiki/minecraft/bedrock/raknet/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/minecraft/bedrock/raknet/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/minecraft/bedrock/raknet/" />
+    <loc>https://nhanaz.io.vn/en/library/minecraft/bedrock/raknet/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/library/minecraft/bedrock/raknet/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/library/minecraft/bedrock/raknet/" />
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://nhanaz.io.vn/wiki/minecraft/bedrock/resource-packs/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/minecraft/bedrock/resource-packs/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/minecraft/bedrock/resource-packs/" />
+    <loc>https://nhanaz.io.vn/library/minecraft/bedrock/resource-packs/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/library/minecraft/bedrock/resource-packs/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/library/minecraft/bedrock/resource-packs/" />
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://nhanaz.io.vn/en/wiki/minecraft/bedrock/resource-packs/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/minecraft/bedrock/resource-packs/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/minecraft/bedrock/resource-packs/" />
+    <loc>https://nhanaz.io.vn/en/library/minecraft/bedrock/resource-packs/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/library/minecraft/bedrock/resource-packs/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/library/minecraft/bedrock/resource-packs/" />
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://nhanaz.io.vn/wiki/minecraft/bedrock/chunks/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/minecraft/bedrock/chunks/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/minecraft/bedrock/chunks/" />
+    <loc>https://nhanaz.io.vn/library/minecraft/bedrock/chunks/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/library/minecraft/bedrock/chunks/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/library/minecraft/bedrock/chunks/" />
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://nhanaz.io.vn/en/wiki/minecraft/bedrock/chunks/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/minecraft/bedrock/chunks/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/minecraft/bedrock/chunks/" />
+    <loc>https://nhanaz.io.vn/en/library/minecraft/bedrock/chunks/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/library/minecraft/bedrock/chunks/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/library/minecraft/bedrock/chunks/" />
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://nhanaz.io.vn/wiki/minecraft/bedrock/nbt/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/minecraft/bedrock/nbt/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/minecraft/bedrock/nbt/" />
+    <loc>https://nhanaz.io.vn/library/minecraft/bedrock/nbt/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/library/minecraft/bedrock/nbt/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/library/minecraft/bedrock/nbt/" />
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://nhanaz.io.vn/en/wiki/minecraft/bedrock/nbt/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/minecraft/bedrock/nbt/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/minecraft/bedrock/nbt/" />
+    <loc>https://nhanaz.io.vn/en/library/minecraft/bedrock/nbt/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/library/minecraft/bedrock/nbt/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/library/minecraft/bedrock/nbt/" />
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://nhanaz.io.vn/wiki/minecraft/bedrock/authentication/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/minecraft/bedrock/authentication/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/minecraft/bedrock/authentication/" />
+    <loc>https://nhanaz.io.vn/library/minecraft/bedrock/authentication/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/library/minecraft/bedrock/authentication/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/library/minecraft/bedrock/authentication/" />
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://nhanaz.io.vn/en/wiki/minecraft/bedrock/authentication/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/minecraft/bedrock/authentication/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/minecraft/bedrock/authentication/" />
+    <loc>https://nhanaz.io.vn/en/library/minecraft/bedrock/authentication/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/library/minecraft/bedrock/authentication/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/library/minecraft/bedrock/authentication/" />
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://nhanaz.io.vn/wiki/minecraft/bedrock/capture/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/minecraft/bedrock/capture/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/minecraft/bedrock/capture/" />
+    <loc>https://nhanaz.io.vn/library/minecraft/bedrock/capture/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/library/minecraft/bedrock/capture/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/library/minecraft/bedrock/capture/" />
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://nhanaz.io.vn/en/wiki/minecraft/bedrock/capture/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/minecraft/bedrock/capture/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/minecraft/bedrock/capture/" />
+    <loc>https://nhanaz.io.vn/en/library/minecraft/bedrock/capture/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/library/minecraft/bedrock/capture/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/library/minecraft/bedrock/capture/" />
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://nhanaz.io.vn/wiki/minecraft/bedrock/analysis/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/minecraft/bedrock/analysis/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/minecraft/bedrock/analysis/" />
+    <loc>https://nhanaz.io.vn/library/minecraft/bedrock/analysis/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/library/minecraft/bedrock/analysis/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/library/minecraft/bedrock/analysis/" />
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://nhanaz.io.vn/en/wiki/minecraft/bedrock/analysis/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/minecraft/bedrock/analysis/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/minecraft/bedrock/analysis/" />
+    <loc>https://nhanaz.io.vn/en/library/minecraft/bedrock/analysis/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/library/minecraft/bedrock/analysis/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/library/minecraft/bedrock/analysis/" />
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://nhanaz.io.vn/wiki/minecraft/bedrock/golem/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/minecraft/bedrock/golem/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/minecraft/bedrock/golem/" />
+    <loc>https://nhanaz.io.vn/library/minecraft/bedrock/golem/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/library/minecraft/bedrock/golem/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/library/minecraft/bedrock/golem/" />
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://nhanaz.io.vn/en/wiki/minecraft/bedrock/golem/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/minecraft/bedrock/golem/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/minecraft/bedrock/golem/" />
+    <loc>https://nhanaz.io.vn/en/library/minecraft/bedrock/golem/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/library/minecraft/bedrock/golem/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/library/minecraft/bedrock/golem/" />
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://nhanaz.io.vn/wiki/minecraft/bedrock/golem-network/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/minecraft/bedrock/golem-network/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/minecraft/bedrock/golem-network/" />
+    <loc>https://nhanaz.io.vn/library/minecraft/bedrock/golem-network/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/library/minecraft/bedrock/golem-network/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/library/minecraft/bedrock/golem-network/" />
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://nhanaz.io.vn/en/wiki/minecraft/bedrock/golem-network/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/minecraft/bedrock/golem-network/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/minecraft/bedrock/golem-network/" />
+    <loc>https://nhanaz.io.vn/en/library/minecraft/bedrock/golem-network/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/library/minecraft/bedrock/golem-network/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/library/minecraft/bedrock/golem-network/" />
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://nhanaz.io.vn/wiki/minecraft/bedrock/golem-mcp/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/minecraft/bedrock/golem-mcp/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/minecraft/bedrock/golem-mcp/" />
+    <loc>https://nhanaz.io.vn/library/minecraft/bedrock/golem-mcp/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/library/minecraft/bedrock/golem-mcp/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/library/minecraft/bedrock/golem-mcp/" />
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://nhanaz.io.vn/en/wiki/minecraft/bedrock/golem-mcp/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/minecraft/bedrock/golem-mcp/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/minecraft/bedrock/golem-mcp/" />
+    <loc>https://nhanaz.io.vn/en/library/minecraft/bedrock/golem-mcp/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/library/minecraft/bedrock/golem-mcp/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/library/minecraft/bedrock/golem-mcp/" />
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://nhanaz.io.vn/wiki/minecraft/bedrock/validation/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/minecraft/bedrock/validation/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/minecraft/bedrock/validation/" />
+    <loc>https://nhanaz.io.vn/library/minecraft/bedrock/validation/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/library/minecraft/bedrock/validation/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/library/minecraft/bedrock/validation/" />
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://nhanaz.io.vn/en/wiki/minecraft/bedrock/validation/</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/wiki/minecraft/bedrock/validation/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/wiki/minecraft/bedrock/validation/" />
+    <loc>https://nhanaz.io.vn/en/library/minecraft/bedrock/validation/</loc>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://nhanaz.io.vn/library/minecraft/bedrock/validation/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://nhanaz.io.vn/en/library/minecraft/bedrock/validation/" />
     <lastmod>2026-12-28</lastmod>
   </url>
   <url>

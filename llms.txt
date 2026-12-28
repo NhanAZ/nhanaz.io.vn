@@ -10,16 +10,14 @@ Agent instructions đầy đủ nằm ở [agent-instructions.md](https://nhanaz
 
 ## Điều hướng nhanh
 
-- [Wiki](https://nhanaz.io.vn/wiki/) - Ghi chép kiến thức theo chủ đề
-- [Docs](https://nhanaz.io.vn/docs/) - Hướng dẫn sử dụng và biên tập
-- [Cách viết bài bằng Markdown](https://nhanaz.io.vn/docs/writing/)
+- [Tìm kiếm](https://nhanaz.io.vn/search/) - Tìm và lọc bài viết, ghi chép và hướng dẫn
+- [Cách viết bài bằng Markdown](https://nhanaz.io.vn/library/writing/)
 - [Trang chủ HTML](https://nhanaz.io.vn/)
 - [Trang chủ Markdown](https://nhanaz.io.vn/index.md)
 - [Giới thiệu về Nguyễn Thành Nhân](https://nhanaz.io.vn/posts/gioi-thieu/)
 - [Liên hệ](https://nhanaz.io.vn/contact/)
 - [Chính sách riêng tư](https://nhanaz.io.vn/privacy/)
 - [Tài liệu cho developer](https://nhanaz.io.vn/developers/)
-- [Bài viết](https://nhanaz.io.vn/blog/)
 - [Connect Brandbook](https://nhanaz.io.vn/posts/connect-brandbook/)
 - [Câu chuyện về glyph](https://nhanaz.io.vn/posts/glyph/)
 - [Dấu mốc](https://nhanaz.io.vn/posts/dau-moc/)
@@ -33,7 +31,6 @@ Agent instructions đầy đủ nằm ở [agent-instructions.md](https://nhanaz
 - Entity graph JSON-LD - [entity.json](https://nhanaz.io.vn/entity.json)
 - Tài liệu developer theo khu vực - [developers/llms.txt](https://nhanaz.io.vn/developers/llms.txt)
 - Ngữ cảnh danh tính theo khu vực - [about/llms.txt](https://nhanaz.io.vn/about/llms.txt)
-- Tài liệu public theo khu vực - [docs/llms.txt](https://nhanaz.io.vn/docs/llms.txt)
 - Mô tả tài nguyên GET tĩnh - [openapi.json](https://nhanaz.io.vn/openapi.json)
 - Ghi chú phạm vi API - [api/llms.txt](https://nhanaz.io.vn/api/llms.txt)
 - Ghi chú xác thực - [auth.md](https://nhanaz.io.vn/auth.md)
@@ -74,7 +71,7 @@ Một số username khác từng dùng hoặc liên quan đến NhanAZ gồm Nh�
 
 - Trang chủ: https://nhanaz.io.vn/
 - Giới thiệu: https://nhanaz.io.vn/posts/gioi-thieu/
-- Bài viết: https://nhanaz.io.vn/blog/
+- Bài viết: https://nhanaz.io.vn/search/
 - Bài mở đầu về lý do dựng lại website: https://nhanaz.io.vn/posts/chao-internet/
 - Connect Brandbook: https://nhanaz.io.vn/posts/connect-brandbook/
 - Câu chuyện về glyph: https://nhanaz.io.vn/posts/glyph/
@@ -153,7 +150,7 @@ Other usernames associated with NhanAZ include NhânAZ, Ghast_Noob, GhastxNoob, 
 
 - Home: https://nhanaz.io.vn/en/
 - About Nguyễn Thành Nhân: https://nhanaz.io.vn/en/posts/about-nhanaz/
-- Writing: https://nhanaz.io.vn/en/blog/
+- Writing: https://nhanaz.io.vn/en/search/
 - Opening note about rebuilding the website: https://nhanaz.io.vn/en/posts/hello-internet/
 - Connect Brandbook: https://nhanaz.io.vn/en/posts/connect-brandbook/
 - glyph project story: https://nhanaz.io.vn/en/posts/glyph/
@@ -196,21 +193,21 @@ Other usernames associated with NhanAZ include NhânAZ, Ghast_Noob, GhastxNoob, 
 
 ## Thư mục Minecraft Bedrock
 
-- [Minecraft Bedrock](https://nhanaz.io.vn/wiki/minecraft/bedrock/) - Kiến thức về giao thức, dữ liệu và công cụ kiểm thử Bedrock.
-- [Bedrock Engineering Suite](https://nhanaz.io.vn/wiki/minecraft/bedrock/engineering-suite/) - Tổng quan bộ công cụ nghiên cứu, ghi lại và kiểm tra phiên Bedrock.
-- [Giao thức Minecraft Bedrock](https://nhanaz.io.vn/wiki/minecraft/bedrock/protocol/) - Các lớp giao tiếp và cách đọc thông tin phiên bản của giao thức Bedrock.
-- [Cấu trúc packet Bedrock](https://nhanaz.io.vn/wiki/minecraft/bedrock/packet/) - Phân biệt packet, trường dữ liệu và bằng chứng về vị trí byte trên đường truyền.
-- [RakNet trong Bedrock](https://nhanaz.io.vn/wiki/minecraft/bedrock/raknet/) - Vai trò của lớp vận chuyển và giới hạn khi quan sát packet Bedrock.
-- [Resource Pack trong Bedrock](https://nhanaz.io.vn/wiki/minecraft/bedrock/resource-packs/) - Vòng đời thương lượng gói tài nguyên và ý nghĩa của từng loại bằng chứng.
-- [Chunk và subchunk trong Bedrock](https://nhanaz.io.vn/wiki/minecraft/bedrock/chunks/) - Cách đọc phần địa hình đã quan sát, palette và giới hạn của bản dựng thế giới.
-- [NBT trong Bedrock](https://nhanaz.io.vn/wiki/minecraft/bedrock/nbt/) - Kiểu dữ liệu NBT và lý do biểu diễn trên mạng khác dữ liệu lưu trên đĩa.
-- [Xác thực phiên Bedrock](https://nhanaz.io.vn/wiki/minecraft/bedrock/authentication/) - Phân biệt danh tính tài khoản, xác thực kết nối và nhãn hiển thị trong công cụ.
-- [Capture phiên Bedrock](https://nhanaz.io.vn/wiki/minecraft/bedrock/capture/) - Định dạng capture của BES, tính toàn vẹn và những gì phiên chưa chứng minh.
-- [Phân tích và xuất capture](https://nhanaz.io.vn/wiki/minecraft/bedrock/analysis/) - Cách chọn dữ liệu để đọc, kiểm tra và lưu trữ sau phiên Bedrock.
-- [Golem](https://nhanaz.io.vn/wiki/minecraft/bedrock/golem/) - Kiểm thử hành vi trên server được kiểm soát bằng Golem.
-- [Golem Network](https://nhanaz.io.vn/wiki/minecraft/bedrock/golem-network/) - Chế độ kết nối Bedrock thực và phạm vi kiểm thử của nó.
-- [Golem MCP](https://nhanaz.io.vn/wiki/minecraft/bedrock/golem-mcp/) - Giao diện MCP cục bộ để điều khiển và truy vấn Golem.
-- [Kiểm thử tương thích Bedrock](https://nhanaz.io.vn/wiki/minecraft/bedrock/validation/) - Phân biệt kiểm thử tự động, phiên thực và bằng chứng hỗ trợ server.
+- [Minecraft Bedrock](https://nhanaz.io.vn/library/minecraft/bedrock/) - Kiến thức về giao thức, dữ liệu và công cụ kiểm thử Bedrock.
+- [Bedrock Engineering Suite](https://nhanaz.io.vn/library/minecraft/bedrock/engineering-suite/) - Tổng quan bộ công cụ nghiên cứu, ghi lại và kiểm tra phiên Bedrock.
+- [Giao thức Minecraft Bedrock](https://nhanaz.io.vn/library/minecraft/bedrock/protocol/) - Các lớp giao tiếp và cách đọc thông tin phiên bản của giao thức Bedrock.
+- [Cấu trúc packet Bedrock](https://nhanaz.io.vn/library/minecraft/bedrock/packet/) - Phân biệt packet, trường dữ liệu và bằng chứng về vị trí byte trên đường truyền.
+- [RakNet trong Bedrock](https://nhanaz.io.vn/library/minecraft/bedrock/raknet/) - Vai trò của lớp vận chuyển và giới hạn khi quan sát packet Bedrock.
+- [Resource Pack trong Bedrock](https://nhanaz.io.vn/library/minecraft/bedrock/resource-packs/) - Vòng đời thương lượng gói tài nguyên và ý nghĩa của từng loại bằng chứng.
+- [Chunk và subchunk trong Bedrock](https://nhanaz.io.vn/library/minecraft/bedrock/chunks/) - Cách đọc phần địa hình đã quan sát, palette và giới hạn của bản dựng thế giới.
+- [NBT trong Bedrock](https://nhanaz.io.vn/library/minecraft/bedrock/nbt/) - Kiểu dữ liệu NBT và lý do biểu diễn trên mạng khác dữ liệu lưu trên đĩa.
+- [Xác thực phiên Bedrock](https://nhanaz.io.vn/library/minecraft/bedrock/authentication/) - Phân biệt danh tính tài khoản, xác thực kết nối và nhãn hiển thị trong công cụ.
+- [Capture phiên Bedrock](https://nhanaz.io.vn/library/minecraft/bedrock/capture/) - Định dạng capture của BES, tính toàn vẹn và những gì phiên chưa chứng minh.
+- [Phân tích và xuất capture](https://nhanaz.io.vn/library/minecraft/bedrock/analysis/) - Cách chọn dữ liệu để đọc, kiểm tra và lưu trữ sau phiên Bedrock.
+- [Golem](https://nhanaz.io.vn/library/minecraft/bedrock/golem/) - Kiểm thử hành vi trên server được kiểm soát bằng Golem.
+- [Golem Network](https://nhanaz.io.vn/library/minecraft/bedrock/golem-network/) - Chế độ kết nối Bedrock thực và phạm vi kiểm thử của nó.
+- [Golem MCP](https://nhanaz.io.vn/library/minecraft/bedrock/golem-mcp/) - Giao diện MCP cục bộ để điều khiển và truy vấn Golem.
+- [Kiểm thử tương thích Bedrock](https://nhanaz.io.vn/library/minecraft/bedrock/validation/) - Phân biệt kiểm thử tự động, phiên thực và bằng chứng hỗ trợ server.
 - [Vì sao mình làm Bedrock Engineering Suite](https://nhanaz.io.vn/posts/vi-sao-minh-lam-bedrock-engineering-suite/) - Nối việc ghi phiên, đọc packet và kiểm thử Bedrock thành một quy trình.
 - [Một packet đi qua những lớp nào trong Minecraft Bedrock?](https://nhanaz.io.vn/posts/mot-packet-bedrock-di-qua-nhung-lop-nao/) - Từ datagram mạng đến trường dữ liệu, mỗi điểm quan sát trả lời một câu hỏi khác nhau.
 - [Từ dữ liệu phiên kết nối đến một thế giới Minecraft](https://nhanaz.io.vn/posts/tu-du-lieu-phien-den-mot-the-gioi-minecraft/) - Những gì có thể dựng lại từ các phần thế giới đã quan sát và những khoảng trống còn lại.
