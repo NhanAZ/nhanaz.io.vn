@@ -4,6 +4,7 @@ const vercelConfig = JSON.parse(
 );
 
 const nextConfig = {
+  devIndicators: false,
   trailingSlash: true,
   async redirects() {
     return [

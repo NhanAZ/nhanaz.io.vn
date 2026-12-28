@@ -1,5 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { existsSync, readFileSync } from "node:fs";
+import { prepareShelf } from "../lib/shelf.js";
 import { contentCatalog, libraryEntries } from "../lib/content-catalog.js";
 import nextConfig from "../next.config.mjs";
 import { categories, topics, normalizeSearch, prepareSearch, searchPrepared } from "../lib/taxonomy.js";
@@ -7,6 +9,22 @@ import { categories, topics, normalizeSearch, prepareSearch, searchPrepared } fr
 const catalog = contentCatalog();
 const vi = catalog.filter((entry) => entry.locale === "vi");
 const index = prepareSearch(vi);
+
+test("the two shelves keep all posts, matching covers and the original FAQ", () => {
+  const pairs = ["vi", "en"].map((locale) => {
+    const contentHtml = readFileSync(locale === "vi" ? "index.html" : "en/index.html", "utf8");
+    const page = { locale, contentHtml };
+    prepareShelf(page);
+    const posts = catalog.filter((entry) => entry.locale === locale && entry.kind === "blog");
+    assert.deepEqual(page.shelf.map((item) => item.url).sort(), posts.map((item) => item.url).sort());
+    assert.match(page.contentHtml.at(-1), /class="answer-card"/);
+    return page.shelf.map(({ cover }) => {
+      assert.ok(existsSync(`assets/images/shelf/${cover}.webp`), cover);
+      return cover;
+    });
+  });
+  assert.deepEqual(pairs[0], pairs[1]);
+});
 
 test("Vietnamese search ignores accents and punctuation", () => {
   assert.equal(normalizeSearch("Đời sinh viên - Lập trình"), "doi sinh vien lap trinh");

@@ -1,7 +1,10 @@
+import { themeInit } from "../lib/theme.js";
 import { useEffect, useMemo, useRef, useState } from "react";
 import Head from "next/head";
 import { categories, topics, labelFor, prepareSearch, searchPrepared } from "../lib/taxonomy.js";
 import { FilterSelect } from "./filter-select.jsx";
+import { Input } from "./ui/input.jsx";
+import { Button } from "./ui/button.jsx";
 
 let catalogRequest;
 function loadCatalog() {
@@ -79,7 +82,7 @@ export function SiteSearch({ locale }) {
     }
   }
   return (
-    <section className="site-search shell content-search" aria-label={en ? "Site search" : "Tìm kiếm toàn trang"}>
+    <section className="content-search" aria-label={en ? "Site search" : "Tìm kiếm toàn trang"}>
       <div className="content-search-inner" ref={root} onBlur={(event) => {
         if (!root.current?.contains(event.relatedTarget)) { setOpen(false); setActive(-1); }
       }}>
@@ -92,7 +95,7 @@ export function SiteSearch({ locale }) {
         }}>
           <div className="site-search-query">
             <label htmlFor="site-search-input">{en ? "Search" : "Tìm kiếm"}</label>
-            <input ref={input} id="site-search-input" type="search" name="q" data-site-search
+            <Input ref={input} id="site-search-input" type="search" name="q" data-site-search
               autoComplete="off" placeholder={en ? "Search titles and topics..." : "Tìm tiêu đề, chủ đề..."}
               value={query} onFocus={() => { setOpen(true); load(); }} onKeyDown={onKeyDown}
               onChange={(event) => { setQuery(event.target.value); setActive(-1); setOpen(true); }}
@@ -117,7 +120,7 @@ export function SiteSearch({ locale }) {
               { value: "oldest", label: en ? "Oldest" : "Cũ nhất" },
               { value: "title", label: en ? "Title" : "Tên A đến Z" },
             ]} />}
-          <button className="search-submit" type="submit">{en ? "View results" : "Xem kết quả"} <span aria-hidden="true">→</span></button>
+          <Button className="search-submit" type="submit">{en ? "View results" : "Xem kết quả"} <span aria-hidden="true">→</span></Button>
         </form>
         {show && (
           <div className="search-dropdown">
@@ -206,12 +209,18 @@ function SearchResults({ entries, locale }) {
 export function SearchPage({ entries, locale }) {
   const en = locale === "en";
   return <>
-    <Head><title>{en ? "Search" : "Tìm kiếm"} - NhanAZ</title><meta name="robots" content="noindex, follow" /></Head>
+    <Head>
+      <meta name="theme-color" content="#ffffff" />
+      <script dangerouslySetInnerHTML={{ __html: themeInit }} />
+      <title>{en ? "Search - NhanAZ" : "Tìm kiếm - NhanAZ"}</title>
+      <meta name="robots" content="noindex, follow" />
+    </Head>
     <main id="main" className="shell collection-page">
       <header className="collection-page-heading">
         <h1>{en ? "Search" : "Tìm kiếm"}</h1>
         <p>{en ? "Find articles, notes and pages across the site." : "Tìm bài viết, ghi chép và các trang trên website."}</p>
       </header>
+      <SiteSearch locale={locale} />
       <SearchResults entries={entries} locale={locale} />
     </main>
   </>;

@@ -1,16 +1,8 @@
+import { themeInit } from "../lib/theme.js";
 import Head from "next/head";
 import { categories, topics, labelFor } from "../lib/taxonomy.js";
 
 const origin = "https://nhanaz.io.vn";
-const themeInit = `(() => {
-  const root = document.documentElement;
-  let theme = null;
-  try { theme = localStorage.getItem("nhanaz-color-theme"); } catch {}
-  if (theme !== "light" && theme !== "dark") theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-  root.dataset.theme = theme;
-  root.style.colorScheme = theme;
-  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", theme === "dark" ? "#11110f" : "#ffffff");
-})();`;
 
 function LibrarySidebar({ entries, page, locale }) {
   const english = locale === "en";
@@ -34,13 +26,10 @@ function LibrarySidebar({ entries, page, locale }) {
     </nav>
   );
   return (
-    <aside className="knowledge-sidebar">
-      <div className="knowledge-sidebar-desktop">{navigation}</div>
-      <details className="knowledge-sidebar-mobile">
-        <summary>{english ? "Browse by category" : "Duyệt theo danh mục"}</summary>
-        {navigation}
-      </details>
-    </aside>
+    <details className="library-browser">
+      <summary>{english ? "Browse by category" : "Duyệt theo danh mục"}</summary>
+      {navigation}
+    </details>
   );
 }
 
@@ -62,7 +51,7 @@ export function MarkdownPage({ page, locale, catalog = [] }) {
   return (
     <>
       <Head>
-        <title>{page.title} - NhanAZ</title>
+        <title>{`${page.title} - NhanAZ`}</title>
         <meta name="description" content={page.description} />
         <meta name="robots" content="index, follow" />
         <meta name="theme-color" content="#ffffff" />
@@ -84,16 +73,18 @@ export function MarkdownPage({ page, locale, catalog = [] }) {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
       </Head>
         <main id="main" className="shell knowledge-layout">
-          <LibrarySidebar entries={catalog} page={page} locale={locale} />
           <article className="knowledge-article">
             <header className="knowledge-heading">
-              <p>{labelFor(categories, page.category, locale)}{page.date && ` - ${page.date}`}</p>
+              <p>{labelFor(categories, page.category, locale)}{page.date && ` · ${page.date}`} · {page.minutes} {english ? "min read" : "phút đọc"}</p>
               <h1>{page.title}</h1>
               <div>{page.description}</div>
+              {page.cover && <img className="post-cover" src={`/assets/images/shelf/${page.cover}.webp`} alt=""/>}
             </header>
             <div className="article-layout knowledge-reading">
+              <aside className="article-rail">
+                <LibrarySidebar entries={catalog} page={page} locale={locale} />
+              </aside>
               <div className="prose" dangerouslySetInnerHTML={{ __html: page.html }} />
-              <aside className="article-rail" />
             </div>
             <nav className="article-topics" aria-label={english ? "Article topics" : "Chủ đề bài viết"}>
               {page.topics.map((id) => <a key={id} href={`${english ? "/en" : ""}/search/?topic=${id}`}>{labelFor(topics, id, locale)}</a>)}

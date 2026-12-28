@@ -1,5 +1,7 @@
 import { useEffect, useState } from "react";
 import { Button } from "./ui/button.jsx";
+import { Search, Menu, Moon, Sun, ArrowUp, ArrowUpRight, Globe2 } from "lucide-react";
+import { Dialog, DialogContent, DialogTitle, DialogTrigger } from "./ui/dialog.jsx";
 import { SiteSearch } from "./content-search.jsx";
 
 function LanguageSwitch({ isEnglish, alternatePath }) {
@@ -32,7 +34,7 @@ function LanguageSwitch({ isEnglish, alternatePath }) {
     <Button
       asChild
       variant="ghost"
-      className="language-switch grid min-h-12 place-items-center p-0 text-sm font-bold tracking-[0.06em] text-ink transition-colors duration-150 hover:bg-transparent hover:text-muted max-[740px]:min-h-12"
+      className="language-switch toolbar-button"
     >
       <a
         href={alternatePath}
@@ -41,7 +43,7 @@ function LanguageSwitch({ isEnglish, alternatePath }) {
         aria-label={query.text}
         onClick={handleClick}
       >
-        {query.label}
+        <Globe2 size={17} /> {query.label}
       </a>
     </Button>
   );
@@ -118,7 +120,7 @@ function ThemeSwitch({ isEnglish }) {
     <Button
       variant="ghost"
       size="icon"
-      className="theme-switch grid min-h-[76px] w-9 min-w-9 self-stretch place-items-center border-0 bg-transparent p-0 text-ink transition-opacity duration-[var(--motion-fast)] hover:bg-transparent hover:opacity-70 focus-visible:ring-0 focus-visible:[&>span]:shadow-[0_0_0_3px_var(--line)] active:opacity-50 max-[740px]:min-h-12"
+      className="theme-switch toolbar-button"
       type="button"
       data-active-theme={theme}
       aria-label={label}
@@ -126,85 +128,97 @@ function ThemeSwitch({ isEnglish }) {
       title={label}
       onClick={toggleTheme}
     >
-      <span
-        className="block size-[18px] bg-[var(--theme-switch-fill)] transition-colors duration-[260ms]"
-        aria-hidden="true"
-      />
+      <Moon size={19} /><Sun size={20} />
     </Button>
   );
 }
 
-function SiteHeader({ isEnglish, alternatePath }) {
-  return (
-    <>
-      <a className="skip-link" href="#main">
-        {isEnglish ? "Skip navigation" : "Bỏ qua điều hướng"}
-      </a>
-      <header className="site-header shell sticky top-0 z-20 flex min-h-[76px] items-center justify-between border-b border-line bg-paper-glass backdrop-blur-[12px] max-[740px]:static max-[740px]:min-h-0">
-        <a
-          className="brand flex items-center gap-[13px] text-sm font-bold tracking-[0.04em] text-ink transition-transform duration-[var(--motion-fast)] hover:-translate-y-px max-[740px]:min-h-12"
-          href={isEnglish ? "/en/" : "/"}
-          aria-label={isEnglish ? "nhanaz.io.vn - Home" : "nhanaz.io.vn - Trang chủ"}
-        >
-          <img
-            className="size-[34px] object-contain"
-            src="/assets/favicon.svg?v=20260630-29"
-            alt=""
-            aria-hidden="true"
-          />
-          <span>nhanaz.io.vn</span>
-        </a>
-        <nav
-          className="site-nav ml-auto flex self-stretch items-center gap-[clamp(16px,2vw,28px)] max-[740px]:gap-3"
-          aria-label={isEnglish ? "Theme and language options" : "Tùy chọn giao diện và ngôn ngữ"}
-        >
-          <LanguageSwitch isEnglish={isEnglish} alternatePath={alternatePath} />
-          <ThemeSwitch isEnglish={isEnglish} />
-        </nav>
-      </header>
-    </>
-  );
+function SearchLauncher({ en, archive }) {
+  const [open, setOpen] = useState(false);
+  const label = en ? "Search" : "Tìm kiếm";
+  const launch = () => {
+    if (archive) document.querySelector("[data-site-search]")?.focus();
+    else setOpen(true);
+  };
+  useEffect(() => {
+    function shortcut(e) {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
+        e.preventDefault();
+        launch();
+      }
+    }
+    document.addEventListener("keydown", shortcut);
+    return () => document.removeEventListener("keydown", shortcut);
+  }, [archive]);
+  return <Dialog open={open} onOpenChange={setOpen}>
+    <Button variant="outline" className="search-launch" onClick={launch} aria-label={label} aria-keyshortcuts="Control+k Meta+k">
+      <Search size={17}/><span>{label}...</span><kbd>Ctrl K</kbd>
+    </Button>
+    <DialogContent className="search-panel" closeLabel={en ? "Close" : "Đóng"} aria-describedby={undefined}
+      onCloseAutoFocus={(event) => {
+        event.preventDefault();
+        document.querySelector(".search-launch")?.focus();
+      }}>
+      <DialogTitle>{label}</DialogTitle>
+      <SiteSearch locale={en ? "en" : "vi"}/>
+    </DialogContent>
+  </Dialog>;
 }
 
-function SiteFooter({ isEnglish }) {
-  return (
-    <footer className="site-footer shell mt-0 bg-inverse-bg text-inverse-text">
-      <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-9 px-12 py-16 max-[700px]:grid-cols-1 max-[700px]:gap-6 max-[700px]:px-7 max-[700px]:py-[52px]">
-        <p className="footer-title m-0 max-w-[700px] text-[clamp(28px,3.2vw,36px)] font-medium leading-[1.05] tracking-[-0.05em] max-[700px]:max-w-[420px] max-[700px]:text-[30px]">
-          {isEnglish ? "Keeping what I learn and make." : "Cất lại những điều mình đã học và làm."}
-        </p>
-        <a
-          className="footer-email justify-self-start border-b border-inverse-text pb-[6px] text-xs font-bold tracking-[0.04em] transition-colors hover:text-inverse-hover"
-          href="mailto:itsnhanaz@gmail.com"
-        >
-          {isEnglish ? "Get in touch ↗" : "Liên hệ ↗"}
+function SiteHeader({ isEnglish: en, alternatePath, archive, home }) {
+  const base = en ? "/en" : "";
+  const menu = en ? "Menu" : "Điều hướng";
+  const links = [
+    [base + "/", en ? "Home" : "Trang chủ", home],
+    [base + "/search/", en ? "Archive" : "Kho bài viết", archive],
+    [en ? "/en/posts/about-nhanaz/" : "/posts/gioi-thieu/", en ? "About" : "Về mình", /\/(gioi-thieu|about-nhanaz)\/$/.test(alternatePath)],
+    [base + "/contact/", en ? "Contact" : "Liên hệ", alternatePath.endsWith("/contact/")],
+  ].map(([href, label, current]) => <a key={href} href={href} aria-current={current ? "page" : undefined}>{label}</a>);
+  return <>
+    <a className="skip-link" href="#main">{en ? "Skip navigation" : "Bỏ qua điều hướng"}</a>
+    <header className="site-header">
+      <div className="shell masthead">
+        <a className="wordmark" href={base + "/"}>
+          <img src="/assets/favicon.svg?v=20260630-29" width="33" height="33" alt="" />NhanAZ
         </a>
+        <nav className="main-links" aria-label={menu}>{links}</nav>
+        <div className="site-nav">
+          <SearchLauncher en={en} archive={archive} />
+          <ThemeSwitch isEnglish={en} />
+          <LanguageSwitch isEnglish={en} alternatePath={alternatePath}/>
+          <Dialog>
+            <DialogTrigger asChild><Button variant="ghost" size="icon" className="menu-button" aria-label={menu}><Menu size={22}/></Button></DialogTrigger>
+            <DialogContent className="menu-panel" closeLabel={en ? "Close" : "Đóng"} aria-describedby={undefined}>
+              <DialogTitle>{menu}</DialogTitle>
+              <nav>{links}</nav>
+            </DialogContent>
+          </Dialog>
+        </div>
       </div>
-      <div className="footer-meta flex justify-between gap-5 border-t border-inverse-line px-12 py-[17px] text-xs font-bold tracking-[0.1em] text-inverse-muted max-[700px]:flex-col max-[700px]:px-7 max-[700px]:py-[18px]">
-        <a href={isEnglish ? "/en/privacy/" : "/privacy/"}>
-          {isEnglish ? "Privacy" : "Riêng tư"}
-        </a>
-        <a href={isEnglish ? "/en/developers/" : "/developers/"}>
-          {isEnglish ? "Developer resources" : "Tài nguyên developer"}
-        </a>
-        <a href="https://github.com/NhanAZ/nhanaz.io.vn">
-          {isEnglish ? "Source repo ↗" : "Mã nguồn ↗"}
-        </a>
-        <span>© <span data-year>2026</span> NhanAZ</span>
-        <span>Set in Space Grotesk</span>
-        <a href="#main">{isEnglish ? "Back to top ↑" : "Lên đầu trang ↑"}</a>
-      </div>
-    </footer>
-  );
+    </header>
+  </>;
 }
 
-export function SiteShell({ isEnglish, alternatePath, children }) {
-  return (
-    <>
-      <SiteHeader isEnglish={isEnglish} alternatePath={alternatePath} />
-      <SiteSearch locale={isEnglish ? "en" : "vi"} />
-      {children}
-      <SiteFooter isEnglish={isEnglish} />
-    </>
-  );
+function SiteFooter({ isEnglish: en }) {
+  return <footer className="site-footer shell">
+    <div>
+      <p>{en ? "Keeping what I learn and make." : "Cất lại những điều mình đã học và làm."}</p>
+      <a href="mailto:itsnhanaz@gmail.com">{en ? "Get in touch" : "Liên hệ"} <ArrowUpRight size={16}/></a>
+    </div>
+    <div>
+      <span>© <span data-year>2026</span> NhanAZ</span>
+      <a href={en ? "/en/privacy/" : "/privacy/"}>{en ? "Privacy" : "Riêng tư"}</a>
+      <a href={en ? "/en/developers/" : "/developers/"}>{en ? "Developer resources" : "Tài nguyên developer"}</a>
+      <a href="https://github.com/NhanAZ/nhanaz.io.vn">{en ? "Source repo" : "Mã nguồn"} <ArrowUpRight size={14}/></a>
+      <a href="#main">{en ? "Back to top" : "Lên đầu trang"} <ArrowUp size={15}/></a>
+    </div>
+  </footer>;
+}
+
+export function SiteShell({ children, ...props }) {
+  return <>
+    <SiteHeader {...props} />
+    {children}
+    <SiteFooter isEnglish={props.isEnglish}/>
+  </>;
 }

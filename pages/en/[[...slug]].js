@@ -1,3 +1,4 @@
+import { covers, illustratePost, prepareShelf } from "../../lib/shelf.js";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -73,6 +74,7 @@ export async function getStaticProps(context) {
   const segments = context.params.slug || [];
   const markdownPage = markdownPageFor("/en/" + segments.join("/") + "/", "en");
   if (markdownPage) {
+    markdownPage.cover = covers[markdownPage.translationKey] || null;
     const catalogView = { kind: "library", entries: libraryEntries("en", !markdownPage.isIndex) };
     return { props: { markdownPage, catalogView, locale: "en", hasSiteShell: true, alternatePath: markdownPage.alternatePath } };
   }
@@ -86,5 +88,7 @@ export async function getStaticProps(context) {
   if (!fs.existsSync(sourcePath)) return { notFound: true };
   const page = extractPage(fs.readFileSync(sourcePath, "utf8"));
   if (segments[0] === "posts") page.contentHtml = addArticleTopics(page.contentHtml, "/en/" + segments.join("/") + "/", "en");
+  if (segments[0] === "posts") illustratePost(page, "/" + segments.join("/") + "/");
+  if (!segments.length) prepareShelf(page);
   return { props: page };
 }
