@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
-import { readMarkdownPages } from "../lib/markdown-content.js";
+import { readMarkdownPages, markdownPageFor } from "../lib/markdown-content.js";
 import { contentCatalog } from "../lib/content-catalog.js";
 import { prepareSearch, searchPrepared } from "../lib/taxonomy.js";
 
@@ -37,4 +37,11 @@ test("Bedrock topics and abbreviations are searchable", () => {
     assert.ok(searchPrepared(index, query).some(({ entry }) =>
       entry.url.startsWith("/wiki/minecraft/bedrock/")), query);
   }
+});
+
+test("Markdown tables have a keyboard-accessible scroll container", () => {
+  const vi = markdownPageFor("/wiki/minecraft/bedrock/engineering-suite/", "vi").html;
+  const en = markdownPageFor("/en/wiki/minecraft/bedrock/engineering-suite/", "en").html;
+  assert.match(vi, /class="prose-table-wrap" role="region" aria-label="Bảng có thể cuộn" tabindex="0"><table>/);
+  assert.match(en, /class="prose-table-wrap" role="region" aria-label="Scrollable table" tabindex="0"><table>/);
 });

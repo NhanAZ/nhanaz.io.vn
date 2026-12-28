@@ -56,7 +56,7 @@ Tài liệu này là ghi chú vận hành cho agent khi sửa project `nhanaz.io
 - Bài dấu mốc nằm ở `posts/dau-moc/index.html`, bài giới thiệu nằm ở `posts/gioi-thieu/index.html`.
 - Các bản tiếng Anh tương ứng nằm trong `en/posts/`, với slug tiếng Anh rõ nghĩa.
 - Các URL cũ `/projects/`, `/vibe/`, `/github/`, `/achievements/` và `/about/` chỉ phục vụ chuyển hướng `noindex`. Không đưa chúng vào sitemap hoặc menu. Trang GitHub cũ chuyển về trang chủ, không chuyển dữ liệu thành bài viết.
-- Blog ghim bài Giới thiệu và Dấu mốc ở đầu danh sách.
+- Blog sắp bài theo ngày đăng mặc định. Giới thiệu và Dấu mốc không được ghim.
 - Header chỉ có logo, nút giao diện sáng/tối và liên kết đổi ngôn ngữ. Footer dùng chung một cấu trúc trên mọi trang tiếng Việt và một cấu trúc tương ứng trên mọi trang tiếng Anh. Các component này nằm trong `components/site-shell.jsx`.
 - Bản tiếng Anh nằm trong thư mục `en/` và được biên tập thủ công song song với bản Việt. `scripts/build-english.mjs` chỉ kiểm tra cặp trang, canonical và hreflang, không dịch hoặc ghi đè file HTML.
 - Slug của bài tiếng Anh trong `en/posts/` phải được viết bằng tiếng Anh rõ nghĩa, không dùng lại slug tiếng Việt chỉ để hai thư mục trông giống nhau.
